@@ -1,6 +1,6 @@
 # MRTG architecture
 
-**Status: Labs 01–27 validated. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
+**Status: Labs 01–28 validated. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
 
 The initial Lab 01 baseline used the existing Entra directory and active `MRTG-AZ104-Lab-Subscription` with Owner access. A $10 monthly budget was configured. The temporary tagged resource group was deleted; no paid workload was deployed. Later workload deployments and cleanup are recorded below. This is historical evidence, not a live inventory check. See [Lab 01](../labs/lab-01-subscription-inventory-and-cost-baseline/README.md).
 
@@ -82,7 +82,8 @@ Network reachability and identity authorization must both be tested; success at 
 | Administrative log investigation | Export, KQL timeline/failure attribution and deletion recovery | [Lab 25](../labs/lab-25-logs-and-operational-questions/README.md) | Historical evidence; groups/export removed |
 | Alert notification control | Real email, suppression and restored delivery | [Lab 26](../labs/lab-26-actionable-alerts/README.md) | Historical evidence; monitoring and target groups absent |
 | Network incident response | Validated; disposable group and connection monitor removed | [Lab 27](../labs/lab-27-network-incident-response/README.md) | Historical one-path incident evidence; USD 0.69 posted group usage November 26; separate monitor excluded |
-| Backup-service restore and regional recovery | Planned | None | Labs 28–29 |
+| Backup-service disk restore | Validated; active lab groups and targeted restore point collection removed; vault soft-deleted | [Lab 28](../labs/lab-28-backup-with-a-proven-restore/README.md) | Three recovered hashes match; scheduled purge December 11 remains unverified |
+| Regional recovery | Planned | None | Lab 29 |
 | Lab 16 AD DS and Azure Files | Snapshot recovery; rebuilt P2S/private endpoint, Kerberos and Finance/HR folder tests passed; Azure group, hosts override and storage AD object removed | [Lab 16](../labs/lab-16-department-file-access-and-the-ad-bridge/README.md) | Historical evidence; final rebuild cost unverified; local test users/groups/OU retained |
 | Hybrid connectivity and identity | Lab 16 private VPN SMB path and local AD DS Kerberos demonstrated; no Entra synchronization | Lab 16 user connectivity and CIFS ticket evidence | Hybrid DNS forwarding, identity sync and narrower share assignments remain future work |
 
@@ -173,3 +174,11 @@ Connection Monitor cm-mrtg-lab27-client-app in NetworkWatcherRG used law-mrtg-la
 The named connection monitor was deleted separately; final monitor count=0 and lab group exists=false. The shared Network Watcher was retained; key-file cleanup, permanent workspace purge, unrelated state and final cost were not verified.
 
 Lab 27 cost follow-up on November 26 showed USD 0.69 posted for rg-mrtg-lab27-network: VMs 0.62, Virtual Network 0.04, Storage 0.03, Bandwidth below 0.01 and Log Analytics 0.00. The NetworkWatcherRG monitor is outside this filter. Final total cost, invoice and cash spend remain unverified; see the [cost ledger](cost-ledger.md).
+
+## Lab 28 — Historical Azure Backup recovery
+
+[Lab 28](../labs/lab-28-backup-with-a-proven-restore/README.md) used a Central US Ubuntu Standard_B2s_v2 VM, a 4 GiB data disk and rsv-mrtg-lab28 in rg-mrtg-lab28-backup. VNet 10.28.0.0/16 and subnet 10.28.1.0/24 contained source 10.28.1.4; Run Command provided administration. LRS vault storage, DefaultPolicy daily backup/30-day retention, two-day instant snapshots and AlwaysON 14-day soft deletion were observed.
+
+After deletion and overwrite of synthetic files, an earlier filesystem-consistent point restored OS/data disks into rg-mrtg-lab28-restore using Standard LRS staging storage. The selected point displayed Snapshot and Vault-Standard; vault-only recovery was not isolated. The restored data disk was attached at LUN 1, mounted read-only without journal replay and verified against three original SHA-256 hashes held on the source OS disk. No restored-OS boot, application or regional failover was tested.
+
+Both lab groups and the named restore point collection in shared AzureBackupRG_centralus_1 were removed. The vault remains listed as soft-deleted, with purge scheduled December 11, 2026 at 11:44:52 AM Central; permanent purge is unverified. Shared platform groups remain. November 28 posted usage was USD 1.49 across the two disposable groups; shared-group snapshots are excluded, so final total remains unverified.

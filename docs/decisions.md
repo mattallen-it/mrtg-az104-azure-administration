@@ -113,3 +113,17 @@ Publish the reviewed November 22 cost package and November 23 group-filter searc
 [Lab 27 results](../labs/lab-27-network-incident-response/README.md). No identity-license purchase, alert rule, automated remediation or final cost claim. Portal USD 0 banner and USD 0.3/month row were inconsistent estimates; combined session cost was not captured.
 
 Lab 27 cost follow-up — November 26: preserve the author-redacted USD 0.69 resource-group snapshot as posted usage. The monitor was stored in NetworkWatcherRG and is excluded by the group filter; do not treat this as the full final lab total or infer post-cleanup runtime from daily cost buckets. [Cost evidence](../labs/lab-27-network-incident-response/screenshots/lab27-cost-review-2026-11-26.png).
+
+## Lab 28 — Prove recovery against the original bytes
+
+| Decision | Reason and observed result |
+|---|---|
+| Preserve the SHA-256 manifest on the OS disk | Kept the baseline outside the deliberately damaged data volume; three original hashes matched on the restored disk |
+| Use Azure Backup with a filesystem-consistent point | Exercised a backup-service restore rather than another manual disk snapshot; application consistency was not claimed |
+| Restore disks to a separate group | Preserved the damaged original for comparison; only the restored data disk was attached, with no restored-OS boot claim |
+| Resolve the restored LUN and mount ro,noload | Avoided duplicate-UUID selection and writes/journal replay on the recovered ext4 filesystem |
+| Retain the service-enforced deletion state | AlwaysON soft delete was observed; completed deletion jobs were not represented as permanent purge |
+| Remove only lab-specific shared snapshots | Targeted the Lab 28 restore point collection and verified count zero; retained the shared backup resource group |
+| Record cost-filter coverage | November 28 USD 1.49 covers both lab groups; AzureBackupRG_centralus_1 is excluded, so complete final cost is unverified |
+
+[Lab 28 results](../labs/lab-28-backup-with-a-proven-restore/README.md). The selected point displayed Snapshot and Vault-Standard; no vault-only or cross-region recovery claim. Vault purge was scheduled for December 11, 2026, 11:44:52 AM Central, not observed complete. All 30 reviewed screenshots are published, including the author-supplied vault-properties replacement with both subscription ID occurrences masked.

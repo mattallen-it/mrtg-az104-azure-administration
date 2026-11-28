@@ -198,3 +198,15 @@ The [Lab 21](../labs/lab-21-availability-and-scale/README.md) group was absent i
 | Application identity | Synthetic unauthenticated HTTP response | No managed identity, Entra OS login or application authorization boundary tested |
 
 [Lab 27 evidence](../labs/lab-27-network-incident-response/README.md). Requested no new inbound SSH rule; full effective rules and external-source denial were not independently captured. Both lab VMs/group and the separate monitor were removed according to final named checks. Generated Cloud Shell key paths are shown without secret material; key-file removal was not verified.
+
+## Lab 28 — Backup administration and recovered content
+
+| Actor or boundary | Observed operation | Evidence limit |
+|---|---|---|
+| Existing lab administrator | Provider registration, VM/vault management, backup enable/restore/delete and cleanup | No new dedicated backup role assignment or least-privilege denial test captured |
+| Azure Run Command | Guest disk preparation, controlled damage and restored-file hash verification | Interactive SSH access was not tested; generated key material was not published |
+| Restored data volume | Explicit LUN 1 device mounted read-only with journal replay suppressed; three original hashes matched | File integrity test, not identity authorization or application recovery |
+| Staging storage | HTTPS required, TLS 1.2 minimum, anonymous blobs disabled; public network/account-key access enabled | No private endpoint or managed-identity restore test; portal restore identity Disabled |
+| Backup deletion boundary | DeleteBackupData completed; item SoftDeleted=true and ProtectionStopped; vault listed among deleted vaults | Retention enforced after deletion request; permanent purge unverified |
+
+[Lab 28 evidence](../labs/lab-28-backup-with-a-proven-restore/README.md). The synthetic access.csv row is fixture content, not an implemented Azure role assignment. No premium identity feature, Resource Guard or multi-user authorization test was introduced.
