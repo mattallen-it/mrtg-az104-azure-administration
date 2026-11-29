@@ -210,3 +210,15 @@ The [Lab 21](../labs/lab-21-availability-and-scale/README.md) group was absent i
 | Backup deletion boundary | DeleteBackupData completed; item SoftDeleted=true and ProtectionStopped; vault listed among deleted vaults | Retention enforced after deletion request; permanent purge unverified |
 
 [Lab 28 evidence](../labs/lab-28-backup-with-a-proven-restore/README.md). The synthetic access.csv row is fixture content, not an implemented Azure role assignment. No premium identity feature, Resource Guard or multi-user authorization test was introduced.
+
+## Lab 29 — Regional recovery administration and file integrity
+
+| Actor or surface | Observed operation | Evidence limit |
+|---|---|---|
+| Existing lab administrator | Quota requests, source VM and ASR configuration, test failover, cleanup and group deletion | No separate recovery operator or minimum-role/denied-action test |
+| Azure Run Command | Created original fixture and read/hashed recovered content | Test-VM invocation is operator-confirmed; output capture lacks resource header; interactive SSH not tested |
+| Source network | No public IP; NIC NSG selected before deployment | No independent effective-rule/external-denial test or explicit-egress hardening claim |
+| ASR automation and vault | ASR-managed updates, automation account created; vault identity deployment succeeded during setup | Exact generated role assignments and scopes not audited; no least-privilege claim |
+| Recovered file | Same static content/timestamp and SHA-256 as original | Integrity evidence, not identity authorization, application recovery or measured data loss |
+
+[Lab 29 evidence](../labs/lab-29-regional-recovery-exercise/README.md). The 27-image gallery uses two author-redacted resource inventories; raw subscription IDs and private-key material are excluded. No premium identity feature or new user-license trial was introduced. Test resources, source group and recovery group were removed; local private-key deletion was not verified.
