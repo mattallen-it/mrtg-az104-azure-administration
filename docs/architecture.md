@@ -1,6 +1,6 @@
 # MRTG architecture
 
-**Status: Labs 01–28 validated. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
+**Status: Labs 01–29 validated. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
 
 The initial Lab 01 baseline used the existing Entra directory and active `MRTG-AZ104-Lab-Subscription` with Owner access. A $10 monthly budget was configured. The temporary tagged resource group was deleted; no paid workload was deployed. Later workload deployments and cleanup are recorded below. This is historical evidence, not a live inventory check. See [Lab 01](../labs/lab-01-subscription-inventory-and-cost-baseline/README.md).
 
@@ -182,3 +182,11 @@ Lab 27 cost follow-up on November 26 showed USD 0.69 posted for rg-mrtg-lab27-ne
 After deletion and overwrite of synthetic files, an earlier filesystem-consistent point restored OS/data disks into rg-mrtg-lab28-restore using Standard LRS staging storage. The selected point displayed Snapshot and Vault-Standard; vault-only recovery was not isolated. The restored data disk was attached at LUN 1, mounted read-only without journal replay and verified against three original SHA-256 hashes held on the source OS disk. No restored-OS boot, application or regional failover was tested.
 
 Both lab groups and the named restore point collection in shared AzureBackupRG_centralus_1 were removed. The vault remains listed as soft-deleted, with purge scheduled December 11, 2026 at 11:44:52 AM Central; permanent purge is unverified. Shared platform groups remain. November 28 posted usage was USD 1.49 across the two disposable groups; shared-group snapshots are excluded, so final total remains unverified.
+
+## Lab 29 — Historical regional recovery test
+
+[Lab 29](../labs/lab-29-regional-recovery-exercise/README.md) replicated an East US Ubuntu 22.04 Standard_B2s_v2 VM with Standard SSD OS disk and no public IP to West US 2. Source vnet-eastus-1 / snet-eastus-1 held 172.16.0.4; target vnet-eastus-1-asr was verified in West US 2 despite its name. Cache storage was in East US, while the Recovery Services vault and automation account were in West US 2. Normal churn, Standard SSD replica and 24-hour-retention-policy were configured.
+
+Microsoft's downloadable kernel module resolved error 151141 for kernel 6.8.0-1073-azure / Mobility Service 9.68.7978.1 according to the operator report and subsequent healthy protection. ASR test failover succeeded in 2m 29s; the recovered static proof file matched its original SHA-256. No committed failover, application RTO, actual outage or failback was tested. RPO snapshots were 2 minutes before the test and 4 seconds later, not guaranteed data-loss bounds.
+
+Test cleanup succeeded in 1m 11s; the test VM disappeared, replication was removed and all three lab groups were absent. Shared NetworkWatcherRG and AzureBackupRG_centralus_1 remain. Approved quotas remain subscription settings. Actual cost, separate vault retention state and local private-key removal were not verified.

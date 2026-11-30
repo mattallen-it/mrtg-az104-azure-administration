@@ -127,3 +127,17 @@ Lab 27 cost follow-up — November 26: preserve the author-redacted USD 0.69 res
 | Record cost-filter coverage | November 28 USD 1.49 covers both lab groups; AzureBackupRG_centralus_1 is excluded, so complete final cost is unverified |
 
 [Lab 28 results](../labs/lab-28-backup-with-a-proven-restore/README.md). The selected point displayed Snapshot and Vault-Standard; no vault-only or cross-region recovery claim. Vault purge was scheduled for December 11, 2026, 11:44:52 AM Central, not observed complete. All 30 reviewed screenshots are published, including the author-supplied vault-properties replacement with both subscription ID occurrences masked.
+
+## Lab 29 — Verify a regional recovery copy before cleanup
+
+| Decision | Reason and observed result |
+|---|---|
+| Check both regions before replication | East US Bsv2 quota approved to 4 and West US 2 to 2; quota and SKU restrictions were treated separately |
+| Diagnose nested service-job errors | Generic 539 led to kernel compatibility error 151141; Microsoft kernel-module hotfix loaded per operator output, then replication succeeded |
+| Run test failover with source retained | Proved recovery VM creation/start and a static file match without claiming an actual outage or production cutover |
+| Preserve original checksum | Original and recovered proof-file SHA-256 matched; repeated creation was avoided |
+| Report service duration separately | Authoritative test total 2m 29s; later manual validation and RPO snapshots are distinct measures; no declared RTO/RPO target attainment |
+| Remove test, then protection and groups | Cleanup succeeded in 1m 11s; test VM gone, replicated item removed, all three lab groups absent |
+| Retain evidence boundaries | 27 images with two author-redacted replacements; no original hotfix log/test-VM Overview/cost capture in ZIP |
+
+[Lab 29 results](../labs/lab-29-regional-recovery-exercise/README.md). No failback, application-consistency guarantee, full identity authorization audit or final cost claim.

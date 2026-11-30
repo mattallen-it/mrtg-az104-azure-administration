@@ -1,6 +1,6 @@
 # Lab Portfolio
 
-**28/32 labs validated (Labs 01–28).** Labs 29–32 remain planned. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
+**29/32 labs validated (Labs 01–29).** Labs 30–32 remain planned. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
 
 [Lab 21 — Availability and scale](../labs/lab-21-availability-and-scale/README.md) verifies initial placement across two zones, web-service failure/recovery, automatic application bootstrap on scale-out, and manual plus CPU-driven autoscale **2 → 3 → 2**. Final HTTP samples passed through both remaining backends. The gallery publishes **34 screenshots**, including author-redacted cleanup, cost and NSG captures.
 
@@ -21,6 +21,8 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 [Lab 27 — Network incident response](../labs/lab-27-network-incident-response/README.md) records private client HTTP 200 → timeout → 200, IP flow denial by the named NSG rule, local app health during the fault, Connection Monitor green → red → green and verified monitor/group cleanup. Twenty-one reviewed screenshots are indexed, including the November 26 cost follow-up: USD 0.69 posted for the disposable group. The separate monitor is outside that cost filter; final total remains unverified.
 
 [Lab 28 — Backup with a proven restore](../labs/lab-28-backup-with-a-proven-restore/README.md) publishes 30 screenshots of Azure Backup protection, two filesystem-consistent recovery points, controlled file loss/corruption and disk restore with all three original SHA-256 hashes matching. Both lab groups and the targeted restore point collection were removed. The vault remains soft-deleted with purge scheduled December 11, 2026; permanent purge is unverified. November 28 posted usage is USD 1.49 for both lab groups, excluding shared-group snapshot charges; final total remains unverified.
+
+[Lab 29 — Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) publishes 27 reviewed screenshots, including two author-redacted inventory replacements. East US to West US 2 ASR test failover and a matching proof-file SHA-256 were validated after kernel error 151141 remediation. Azure reported 2m 29s for test failover and 1m 11s for cleanup; these are job durations, not application RTO. Replication removal and all three lab-group deletions were verified; cost remains unconfirmed.
 
 ## Lab index
 
@@ -54,7 +56,7 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 | 26 | [Actionable alerts](../labs/lab-26-actionable-alerts/README.md) | Validated — real alerts, sample/live email, suppression and restored delivery, budget recheck and cleanup |
 | 27 | [Network incident response](../labs/lab-27-network-incident-response/README.md) | Validated — private HTTP fault/recovery, named NSG diagnosis, Connection Monitor and cleanup |
 | 28 | [Backup with a proven restore](../labs/lab-28-backup-with-a-proven-restore/README.md) | Validated — Azure Backup restore, original file hashes, cleanup and soft-delete retention |
-| 29 | [Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) | Planned |
+| 29 | [Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) | Validated — ASR regional test failover, original SHA-256 match, kernel remediation and cleanup |
 | 30 | [Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) | Planned |
 | 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Planned |
 | 32 | [Independent rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Planned |
