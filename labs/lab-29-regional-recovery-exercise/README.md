@@ -8,7 +8,7 @@
 
 **Replicated an Ubuntu VM from East US to West US 2, completed an Azure Site Recovery test failover, and verified that the recovered proof file matched the original SHA-256 checksum.** Azure recorded a **2m 29s test failover job** and **1m 11s test cleanup job**. These are service-job durations, not measured end-to-end application RTO.
 
-Preflight ran November 28, 2026; deployment, recovery validation and cleanup ran November 29, America/Chicago. A kernel-module hotfix resolved error 151141 before replication succeeded. All three disposable resource groups were absent in the final subscription-filtered list. Actual cost remains unverified.
+Preflight ran November 28, 2026; deployment, recovery validation and cleanup ran November 29, America/Chicago. A kernel-module hotfix resolved error 151141 before replication succeeded. All three disposable resource groups were absent in the final subscription-filtered list. The December 1 cost review shows USD 0.78 in posted November usage across all three lab resource groups; final billing and cash spend remain unverified.
 
 ## Business problem
 
@@ -83,11 +83,13 @@ Test cleanup succeeded; only the source remained in the VM list. Replicated-item
 
 Deleted rg-mrtg-lab29-dr, rg-mrtg-lab29-dr-asr and Site-recovery-vault-RG. The final subscription-filtered list with all locations contained only pre-existing AzureBackupRG_centralus_1 and NetworkWatcherRG. The cache, automation account and vault were in the removed recovery group. A separate deleted-vault/retention audit, local private-key removal and budget revalidation were not captured. Approved quota settings remain after resource deletion.
 
-No Lab 29 Cost Analysis capture was supplied. The deployment review displayed USD 0.0832/hour compute and USD 63.14/month including the OS disk; these are provisioning estimates, not session charges or complete ASR cost. The earlier B2ts_v2 estimate was superseded. Posted usage, credits, cash spend and final billing remain unverified. See the [cost ledger](../../docs/cost-ledger.md).
+The [December 1 cost review](screenshots/lab29-cost-review-2026-12-01.png) shows **USD 0.78** in accumulated November 2026 usage, filtered to `rg-mrtg-lab29-dr`, `rg-mrtg-lab29-dr-asr` and `site-recovery-vault-rg`. The displayed services are Virtual Machines USD 0.60, Storage USD 0.09, Bandwidth USD 0.09 and Automation USD 0.00; location totals are East US USD 0.71 and West US 2 USD 0.07. These rounded posted amounts are not a final invoice. No separate Site Recovery service line is shown; this does not establish zero ASR cost. Credit application and cash spend remain unverified. The flat daily graph does not establish post-cleanup runtime, and Budget: None in this billing view does not establish the absence of a subscription budget.
+
+The deployment review displayed USD 0.0832/hour compute and USD 63.14/month including the OS disk; these remain provisioning estimates, not session charges or complete ASR cost. The earlier B2ts_v2 estimate was superseded. See the [cost ledger](../../docs/cost-ledger.md).
 
 ## Evidence and limits
 
-The [gallery](screenshots/README.md) contains **27 reviewed screenshots**, including two author-supplied replacements masking subscription IDs. [SHA256SUMS.txt](SHA256SUMS.txt) records the published image bytes. No private SSH key or original script export is included.
+The [gallery](screenshots/README.md) contains **28 reviewed screenshots**, including two author-supplied replacements masking subscription IDs. [SHA256SUMS.txt](SHA256SUMS.txt) records the published image bytes. No private SSH key or original script export is included.
 
 Hotfix success was supplied as conversation text, not a screenshot/exported log in the ZIP. The error capture, operator report and successful subsequent replication are distinguished accordingly. The recovered-file Run Command capture lacks a VM resource header; execution on the test VM is operator-confirmed in the guided workflow. The test job independently verifies recovery VM creation/start; a separate test-VM Overview was not supplied.
 

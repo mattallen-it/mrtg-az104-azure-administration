@@ -1,8 +1,8 @@
 # Lab 29 evidence gallery
 
-**27 published screenshots.**
+**28 published screenshots.**
 
-Preflight November 28 and execution/cleanup November 29, 2026, America/Chicago. Original filenames are retained. The source/recovery resource inventories are author-redacted replacements; their unredacted ZIP originals are excluded. Earlier candidate-region checks are historical preflight observations, not final deployment settings. No cost capture or test-VM Overview was supplied.
+Preflight November 28 and execution/cleanup November 29, 2026, America/Chicago. Original filenames are retained. The source/recovery resource inventories are author-redacted replacements; their unredacted ZIP originals are excluded. Earlier candidate-region checks are historical preflight observations, not final deployment settings. A separate December 1 cost follow-up shows USD 0.78 in posted November usage across all three lab groups. The supplied cost image was losslessly encoded as PNG without changing decoded pixels. No test-VM Overview was supplied.
 
 [Lab results](../README.md) · [Image checksums](../SHA256SUMS.txt)
 
@@ -35,6 +35,7 @@ Preflight November 28 and execution/cleanup November 29, 2026, America/Chicago. 
 | [lab29-test-vm-removed.png](lab29-test-vm-removed.png) | Lab subscription VM list shows source only after test cleanup. |
 | [lab29-westus2-bsv2-quota-approved.png](lab29-westus2-bsv2-quota-approved.png) | West US 2 Bsv2 limit approved to 2. |
 | [lab29-westus2-preflight.png](lab29-westus2-preflight.png) | Candidate-region quota/SKU preflight; not final deployment configuration. Capture results apply to their recorded time. |
+| [lab29-cost-review-2026-12-01.png](lab29-cost-review-2026-12-01.png) | December 1 review: November 2026, all three lab groups, USD 0.78 posted usage; final billing unverified. |
 
 ## Screenshots
 
@@ -145,3 +146,7 @@ Preflight November 28 and execution/cleanup November 29, 2026, America/Chicago. 
 ### lab29-westus2-preflight
 
 ![Historical regional preflight ](lab29-westus2-preflight.png)
+
+### lab29-cost-review-2026-12-01
+
+![November cost analysis filtered to all three Lab 29 groups, showing USD 0.78 posted usage.](lab29-cost-review-2026-12-01.png)

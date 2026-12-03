@@ -138,6 +138,8 @@ Lab 27 cost follow-up — November 26: preserve the author-redacted USD 0.69 res
 | Preserve original checksum | Original and recovered proof-file SHA-256 matched; repeated creation was avoided |
 | Report service duration separately | Authoritative test total 2m 29s; later manual validation and RPO snapshots are distinct measures; no declared RTO/RPO target attainment |
 | Remove test, then protection and groups | Cleanup succeeded in 1m 11s; test VM gone, replicated item removed, all three lab groups absent |
-| Retain evidence boundaries | 27 images with two author-redacted replacements; no original hotfix log/test-VM Overview/cost capture in ZIP |
+| Retain evidence boundaries | 28 images including two author-redacted replacements and a separately supplied December 1 cost capture; no original hotfix log or test-VM Overview |
 
 [Lab 29 results](../labs/lab-29-regional-recovery-exercise/README.md). No failback, application-consistency guarantee, full identity authorization audit or final cost claim.
+
+Lab 29 cost follow-up — December 1: record USD 0.78 in posted November usage filtered to all three lab groups. Keep the original execution-day cost uncertainty as history. The missing Site Recovery service line does not establish zero ASR cost; credits, cash spend and final billing remain unverified. [Cost evidence](../labs/lab-29-regional-recovery-exercise/screenshots/lab29-cost-review-2026-12-01.png).
