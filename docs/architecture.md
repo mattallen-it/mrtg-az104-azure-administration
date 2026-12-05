@@ -190,3 +190,16 @@ Both lab groups and the named restore point collection in shared AzureBackupRG_c
 Microsoft's downloadable kernel module resolved error 151141 for kernel 6.8.0-1073-azure / Mobility Service 9.68.7978.1 according to the operator report and subsequent healthy protection. ASR test failover succeeded in 2m 29s; the recovered static proof file matched its original SHA-256. No committed failover, application RTO, actual outage or failback was tested. RPO snapshots were 2 minutes before the test and 4 seconds later, not guaranteed data-loss bounds.
 
 Test cleanup succeeded in 1m 11s; the test VM disappeared, replication was removed and all three lab groups were absent. Shared NetworkWatcherRG and AzureBackupRG_centralus_1 remain. Approved quotas remain subscription settings. The December 1 review shows USD 0.78 posted November usage across all three lab groups; final billing and cash spend remain unverified. Separate vault retention state and local private-key removal were not verified.
+
+## Lab 30 — Historical lifecycle across management and data access
+
+[Lab 30](../labs/lab-30-joiner-mover-leaver-across-services/README.md) used one East US Standard LRS Hot StorageV2 account in rg-mrtg-lab30-jml. Public networking was enabled without private endpoints; HTTPS/TLS 1.2 was required and anonymous/Shared Key authorization disabled. Two private containers, finance and hr-data, held small synthetic proof files.
+
+| Entitlement | Scope | Membership-driven result |
+|---|---|---|
+| Reader for both department groups | Storage account | Portal navigation without Blob data entitlement |
+| Finance group: Storage Blob Data Reader | finance container | Finance read allowed while Alex belonged to Finance |
+| HR group: Storage Blob Data Reader | hr-data container | HR read allowed after moving Alex to HR |
+| Preparation administrator: Storage Blob Data Contributor | Storage account | Prepared both fixtures; separate from Alex tests |
+
+Opposite-department data listing was denied at both employee stages. Profile Department changed separately from manual group membership. Offboarding removed membership, disabled the account and invoked session revocation; fresh sign-in failed with 50057. Existing-token Blob access was not replayed. The Azure group and lab groups were removed; Alex remained soft-deleted. Shared subscription roles, including an unresolved inherited Unknown Contributor, were not altered. No new user license or premium lifecycle automation was used; posted cost remains unverified.

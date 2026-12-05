@@ -221,4 +221,16 @@ The [Lab 21](../labs/lab-21-availability-and-scale/README.md) group was absent i
 | ASR automation and vault | ASR-managed updates, automation account created; vault identity deployment succeeded during setup | Exact generated role assignments and scopes not audited; no least-privilege claim |
 | Recovered file | Same static content/timestamp and SHA-256 as original | Integrity evidence, not identity authorization, application recovery or measured data loss |
 
-[Lab 29 evidence](../labs/lab-29-regional-recovery-exercise/README.md). The 27-image gallery uses two author-redacted resource inventories; raw subscription IDs and private-key material are excluded. No premium identity feature or new user-license trial was introduced. Test resources, source group and recovery group were removed; local private-key deletion was not verified.
+[Lab 29 evidence](../labs/lab-29-regional-recovery-exercise/README.md). The 28-image gallery uses two author-redacted resource inventories and a December 1 cost follow-up; raw subscription IDs and private-key material are excluded. No premium identity feature or new user-license trial was introduced. Test resources, source group and recovery group were removed; local private-key deletion was not verified.
+
+## Lab 30 — Manual joiner, mover and leaver boundaries
+
+| Actor / stage | Management access | Data / sign-in result |
+|---|---|---|
+| Preparation administrator | Existing inherited subscription Owner; temporary account-scoped Blob Data Contributor | Created both private fixtures using Entra authentication; minimum-admin-role isolation not tested |
+| Alex, Finance member | Storage-account Reader inherited through Finance group | Finance fixture read allowed; HR data listing denied |
+| Alex, moved to HR | Storage-account Reader inherited through HR group | HR fixture read allowed; Finance data listing denied |
+| Alex, leaver | Disabled and zero memberships after manual removal; sessions revoked successfully | Fresh sign-in rejected; Azure Portal sign-in log 50057; existing access-token behavior not tested |
+| Deleted lab identity | Alex retained in Deleted users | Active identity removed; permanent deletion not verified |
+
+Each department’s Storage Blob Data Reader assignment was at its own container scope, while ordinary Reader was at account scope. No direct employee role assignment or account-wide department Blob data role was introduced. The visible inherited Unknown Contributor was not identified or removed; no complete subscription authorization audit is claimed. [Lab 30 results](../labs/lab-30-joiner-mover-leaver-across-services/README.md). No SAS, Shared Key, anonymous data access, premium workflow or Conditional Access policy was used for these tests.

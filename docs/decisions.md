@@ -143,3 +143,18 @@ Lab 27 cost follow-up — November 26: preserve the author-redacted USD 0.69 res
 [Lab 29 results](../labs/lab-29-regional-recovery-exercise/README.md). No failback, application-consistency guarantee, full identity authorization audit or final cost claim.
 
 Lab 29 cost follow-up — December 1: record USD 0.78 in posted November usage filtered to all three lab groups. Keep the original execution-day cost uncertainty as history. The missing Site Recovery service line does not establish zero ASR cost; credits, cash spend and final billing remain unverified. [Cost evidence](../labs/lab-29-regional-recovery-exercise/screenshots/lab29-cost-review-2026-12-01.png).
+
+## Lab 30 — Validate entitlement changes with a separate employee session
+
+| Decision | Reason / observed boundary |
+|---|---|
+| Use manual assigned security groups | Fit the existing Entra Free baseline; no paid trial or Lifecycle Workflows |
+| Separate account Reader from container Blob Data Reader | Permit portal navigation while limiting each department to its own data |
+| Disable Shared Key and anonymous access | Keep employee tests on Entra authorization |
+| Change membership as well as Department | The profile attribute alone did not implement this assigned-group transfer |
+| Test permitted reads and opposite-department list denials | Demonstrate the access boundary at both joiner and mover stages; direct denied blob GET and write denial untested |
+| Disable, revoke sessions and remove memberships | Fresh sign-in failure 50057 confirms account disablement; revocation notification does not prove instant rejection of every existing token |
+| Preserve final cleanup and redaction boundaries | Resource-group absence, directory groups absent and user in Deleted users; two Object ID screenshots replaced before publication |
+| Keep cost unverified | No Cost Analysis capture or numeric session estimate supplied |
+
+[Lab 30 results](../labs/lab-30-joiner-mover-leaver-across-services/README.md). An intermediate filtered resource list did not establish deletion; the final main Resource groups search did. The subscription-inherited Unknown Contributor was left unchanged and remains outside this lab’s resolved findings. No automation, SaaS provisioning, application-wide revocation or compliance claim is made.
