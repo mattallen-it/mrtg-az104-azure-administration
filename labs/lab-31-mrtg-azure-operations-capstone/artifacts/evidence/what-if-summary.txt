@@ -1,0 +1,21 @@
+WHAT-IF STATUS: Succeeded
+Create       Microsoft.Compute/virtualMachines/vm-mrtg-lab31-worker
+Create       Microsoft.Network/natGateways/nat-mrtg-lab31
+Create       Microsoft.Network/networkInterfaces/nic-mrtg-lab31-worker
+Create       Microsoft.Network/networkSecurityGroups/nsg-mrtg-lab31-worker
+Create       Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net
+Create       Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-lab31-worker
+Create       Microsoft.Network/privateEndpoints/pe-mrtg-lab31-blob
+Create       Microsoft.Network/privateEndpoints/pe-mrtg-lab31-blob/privateDnsZoneGroups/default
+Create       Microsoft.Network/publicIPAddresses/pip-mrtg-lab31-egress
+Create       Microsoft.Network/virtualNetworks/vnet-mrtg-lab31
+Create       Microsoft.OperationalInsights/workspaces/law-mrtg-lab31
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/operations
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/operations/providers/Microsoft.Authorization/roleAssignments/925af854-3438-570e-9adc-6d470c0981bd
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/restricted
+Create       Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/providers/Microsoft.Insights/diagnosticSettings/diag-lab31-blob
+COUNTS: {'Create': 17}
+No workload resources were deployed by prepare.sh.
+Review all changes, including Modify/Unsupported/Ignore entries, before deployment.

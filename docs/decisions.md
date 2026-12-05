@@ -158,3 +158,21 @@ Lab 29 cost follow-up — December 1: record USD 0.78 in posted November usage f
 | Keep cost unverified | No Cost Analysis capture or numeric session estimate supplied |
 
 [Lab 30 results](../labs/lab-30-joiner-mover-leaver-across-services/README.md). An intermediate filtered resource list did not establish deletion; the final main Resource groups search did. The subscription-inherited Unknown Contributor was left unchanged and remains outside this lab’s resolved findings. No automation, SaaS provisioning, application-wide revocation or compliance claim is made.
+
+Lab 30 cost follow-up — December 5: retain the original execution-day uncertainty and add the group-filtered December snapshot: Actual/Storage below USD 0.01, Bandwidth USD 0.00. A rounded amount below one cent is not zero, and final billing/credits/cash remain unverified. [Cost capture](../labs/lab-30-joiner-mover-leaver-across-services/screenshots/lab30-cost-review-2026-12-05.png).
+
+## Lab 31 — Correlate private workload behavior, recovery and telemetry
+
+| Decision | Reason / demonstrated boundary |
+|---|---|
+| Preserve Bicep and pinned image version | Baseline and incremental reviewed deployment succeeded; private parameter/key files excluded |
+| Add explicit NAT egress without a VM public IP | Support VM-agent/Run Command connectivity while keeping no inbound VM endpoint; metered NAT resources included in cleanup |
+| Scope worker Contributor to operations | Intentional document processing/recovery writes; separate restricted container list denial |
+| Separate network fault from data authorization | NSG timeout contrasted with Storage OAuth permission denial; named IP flow rule confirmed cause |
+| Restore from an Azure historical version after damage | Matched original/restored SHA-256; new current version, not a local-fixture substitute or whole-VM restore |
+| Review noisy what-if before applying revision | Null-safe parser, unchanged source, sole revision parameter difference and live role-principal comparison; no clean tag-only/zero-drift claim |
+| Correlate logged requester using a fingerprint | OAuth success/denial and recovery sequence matched the worker without publishing raw Object IDs |
+| Curate public artifacts | Identifier-bearing raw state/ZIP excluded; unchanged selected records and derived material distinguished |
+| Delete disposable group and temporary key files | Group/key absence confirmed; three shared Network Watchers retained; final cost/purge unverified |
+
+[Lab 31 results](../labs/lab-31-mrtg-azure-operations-capstone/README.md). No premium identity license/trial, production application endpoint, formal RTO/RPO objective or regulatory compliance claim was introduced.

@@ -1,0 +1,9 @@
+{
+  "Access": "Deny",
+  "Destination": "10.31.2.4/32",
+  "Direction": "Outbound",
+  "Name": "Deny-Lab31-Blob-HTTPS",
+  "Port": "443",
+  "Priority": 200,
+  "Source": "10.31.1.4/32"
+}

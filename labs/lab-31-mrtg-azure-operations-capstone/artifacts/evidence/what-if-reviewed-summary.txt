@@ -1,0 +1,76 @@
+Reviewed what-if status: Succeeded
+Change counts: {'Ignore': 2, 'Modify': 16, 'NoChange': 1}
+Only deploymentRevision changed between parameter files (operator capture).
+Existing role principal matched the live VM; planned principal contained unresolved reference(); role definition unchanged (operator capture).
+
+Resource and property paths (no property before/after values):
+Ignore Microsoft.Compute/disks/disk-mrtg-lab31-worker-os
+Modify Microsoft.Compute/virtualMachines/vm-mrtg-lab31-worker
+  tags.Revision : Modify
+  properties.storageProfile.osDisk.managedDisk.storageAccountType : NoEffect
+Modify Microsoft.Network/natGateways/nat-mrtg-lab31
+  properties.scope : Delete
+  sku.tier : Delete
+  tags.Revision : Modify
+Modify Microsoft.Network/networkInterfaces/nic-mrtg-lab31-worker
+  kind : Delete
+  properties.allowPort25Out : Delete
+  properties.auxiliaryMode : Delete
+  properties.auxiliarySku : Delete
+  properties.disableTcpStateTracking : Delete
+  properties.ipConfigurations : Array
+    0 : Modify
+      properties.privateIPAddress : Delete
+      properties.privateIPAddressVersion : Delete
+  tags.Revision : Modify
+Ignore Microsoft.Network/networkInterfaces/pe-mrtg-lab31-blob.nic.6ef3b89f-570a-4284-ae5c-0fe736875b2a
+Modify Microsoft.Network/networkSecurityGroups/nsg-mrtg-lab31-worker
+  tags.Revision : Modify
+Modify Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net
+  tags.Revision : Modify
+NoChange Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/virtualNetworkLinks/link-lab31-worker
+Modify Microsoft.Network/privateEndpoints/pe-mrtg-lab31-blob
+  properties.isIPv6EnabledPrivateEndpoint : Delete
+  tags.Revision : Modify
+Modify Microsoft.Network/privateEndpoints/pe-mrtg-lab31-blob/privateDnsZoneGroups/default
+  properties.privateDnsZoneConfigs : Array
+    0 : Modify
+      etag : Delete
+      id : Delete
+      properties.provisioningState : Delete
+      type : Delete
+Modify Microsoft.Network/publicIPAddresses/pip-mrtg-lab31-egress
+  properties.ddosSettings : Delete
+  sku.tier : Delete
+  tags.Revision : Modify
+Modify Microsoft.Network/virtualNetworks/vnet-mrtg-lab31
+  properties.privateEndpointVNetPolicies : Delete
+  properties.subnets : Array
+    0 : Modify
+      properties.defaultOutboundAccess : Create
+  tags.Revision : Modify
+Modify Microsoft.OperationalInsights/workspaces/law-mrtg-lab31
+  tags.Revision : Modify
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy
+  tags.Revision : Modify
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default
+  properties.deleteRetentionPolicy.allowPermanentDelete : Delete
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/operations
+  properties.defaultEncryptionScope : Delete
+  properties.denyEncryptionScopeOverride : Delete
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/operations/providers/Microsoft.Authorization/roleAssignments/925af854-3438-570e-9adc-6d470c0981bd
+  properties.principalId : Modify
+  properties.principalType : NoEffect
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/containers/restricted
+  properties.defaultEncryptionScope : Delete
+  properties.denyEncryptionScopeOverride : Delete
+Modify Microsoft.Storage/storageAccounts/stmrtgl31jitt2uviim4sy/blobServices/default/providers/Microsoft.Insights/diagnosticSettings/diag-lab31-blob
+  properties.logs : Array
+    0 : Modify
+      retentionPolicy.days : Delete
+    1 : Modify
+      retentionPolicy.days : Delete
+    2 : Modify
+      retentionPolicy.days : Delete
+  properties.metrics : Delete
+  properties.logAnalyticsDestinationType : Create

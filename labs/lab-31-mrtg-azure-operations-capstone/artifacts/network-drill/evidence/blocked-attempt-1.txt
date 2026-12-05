@@ -1,0 +1,10 @@
+Enable succeeded: 
+[stdout]
+PRIVATE_DNS: ['10.31.2.4']
+BLOB_GET_RESULT: NETWORK_TIMEOUT
+EXPECTED: blocked
+OBSERVED: blocked
+PROBE_EXPECTATION=PASS
+
+[stderr]
+

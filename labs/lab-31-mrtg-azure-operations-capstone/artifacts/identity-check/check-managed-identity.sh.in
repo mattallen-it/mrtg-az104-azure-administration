@@ -1,0 +1,75 @@
+set -eu
+python3 - <<'PY'
+import hashlib
+import ipaddress
+import json
+import socket
+import urllib.request
+import urllib.error
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+host = '__LAB31_STORAGE__.blob.core.windows.net'
+addresses = sorted({row[4][0] for row in socket.getaddrinfo(host,443,family=socket.AF_INET)})
+assert addresses and all(ipaddress.ip_address(a) in ipaddress.ip_network('10.31.2.0/24') for a in addresses), 'Private DNS check failed'
+print('Private endpoint IPv4:', ', '.join(addresses))
+opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+metadata = 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fstorage.azure.com%2F'
+with opener.open(urllib.request.Request(metadata,headers={'Metadata':'true'}),timeout=15) as response:
+    token = json.load(response)['access_token']
+print('Managed identity token acquired; token value is not logged.')
+
+def call(method,path,data=None,extra=None):
+    headers={'Authorization':'Bearer '+token,'x-ms-version':'2023-11-03','User-Agent':'MRTG-Lab31-Worker'}
+    headers.update(extra or {})
+    req=urllib.request.Request('https://'+host+'/'+path,data=data,headers=headers,method=method)
+    try:
+        with opener.open(req,timeout=20) as response:
+            return response.status,response.headers,response.read()
+    except urllib.error.HTTPError as error:
+        return error.code,error.headers,error.read()
+
+def error_code(body):
+    try:
+        return ET.fromstring(body).findtext('Code') or 'Unknown'
+    except ET.ParseError:
+        return 'NonXmlResponse'
+
+blob='operations/recovery-proof.txt'
+original=b'MRTG Lab 31 protected operations record\nRevision: original\nSynthetic data only.\n'
+expected=hashlib.sha256(original).hexdigest()
+status,headers,data=call('GET',blob)
+if status==404:
+    status,headers,data=call('PUT',blob,original,{'x-ms-blob-type':'BlockBlob','Content-Type':'text/plain','If-None-Match':'*'})
+    if status!=201:
+        raise SystemExit(f'CREATE FAILED: HTTP {status}, {error_code(data)}. Stop and review permissions; do not enable keys/public storage access.')
+    print('Operations fixture CREATE: HTTP 201')
+    status,headers,data=call('GET',blob)
+elif status==200:
+    print('Operations fixture already exists; no overwrite performed.')
+if status!=200:
+    raise SystemExit(f'READ FAILED: HTTP {status}, {error_code(data)}. Stop and review permissions.')
+actual=hashlib.sha256(data).hexdigest()
+assert actual==expected,'Existing fixture does not match original; stop rather than replace recovery evidence.'
+version=headers.get('x-ms-version-id')
+assert version,'Blob version ID missing; stop and check versioning.'
+state_dir=Path('/opt/mrtg/lab31')
+state_dir.mkdir(parents=True,exist_ok=True)
+state={'storage_host':host,'blob_path':blob,'original_sha256':actual,'original_version_id':version}
+state_file=state_dir/'baseline.json'
+if state_file.exists():
+    assert json.loads(state_file.read_text())==state,'Baseline metadata already differs; stop rather than overwrite it.'
+else:
+    state_file.write_text(json.dumps(state,indent=2)+'\n')
+    state_file.chmod(0o600)
+print('Operations fixture READ: HTTP 200')
+print('Original SHA256:',actual)
+print('Original version:',version)
+print('Fixture contents:')
+print(data.decode(),end='')
+status,headers,data=call('GET','restricted?restype=container&comp=list')
+code=error_code(data)
+print(f'Restricted container LIST: HTTP {status}, {code}')
+assert status==403 and code=='AuthorizationPermissionMismatch','Expected a permission-denied list response; stop and review the actual error.'
+print('MANAGED_IDENTITY_CHECK=PASS')
+PY

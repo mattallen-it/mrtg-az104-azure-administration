@@ -1,6 +1,6 @@
 # Lab Portfolio
 
-**30/32 labs validated (Labs 01–30).** Labs 31–32 remain planned. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
+**31/32 labs validated (Labs 01–31).** Lab 32 remains planned. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
 
 [Lab 21 — Availability and scale](../labs/lab-21-availability-and-scale/README.md) verifies initial placement across two zones, web-service failure/recovery, automatic application bootstrap on scale-out, and manual plus CPU-driven autoscale **2 → 3 → 2**. Final HTTP samples passed through both remaining backends. The gallery publishes **34 screenshots**, including author-redacted cleanup, cost and NSG captures.
 
@@ -24,7 +24,9 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 
 [Lab 29 — Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) publishes 28 reviewed screenshots, including two author-redacted inventory replacements and the December 1 cost review. East US to West US 2 ASR test failover and a matching proof-file SHA-256 were validated after kernel error 151141 remediation. Azure reported 2m 29s for test failover and 1m 11s for cleanup; these are job durations, not application RTO. Replication removal and all three lab-group deletions were verified. The December 1 review shows USD 0.78 posted November usage across those groups; final billing, credits and cash spend remain unverified.
 
-[Lab 30 — Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) publishes 30 reviewed screenshots, including two author-redacted replacements. Alex’s Finance read / HR list denial changed to HR read / Finance list denial after manual membership changes. Account disablement, zero memberships, successful session-revocation request and fresh sign-in failure 50057 were observed. The lab resource group and department groups were removed; Alex remains in Deleted users. Existing-token invalidation and posted cost were not verified.
+[Lab 30 — Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) publishes 31 reviewed screenshots, including two author-redacted replacements and the December 5 cost review. Alex’s Finance read / HR list denial changed to HR read / Finance list denial after manual membership changes. Account disablement, zero memberships, successful session-revocation request and fresh sign-in failure 50057 were observed. The lab resource group and department groups were removed; Alex remains in Deleted users. Existing-token invalidation was not verified. December 5 posted December usage was below USD 0.01 for the lab group; final billing and cash spend remain unverified.
+
+[Lab 31 — MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) publishes 26 reviewed screenshots and a curated artifact set. Bicep baseline/revision deployments, private DNS, worker OAuth operations/restricted-list denial, named NSG timeout/recovery and version-based Blob restoration with original SHA-256 were observed. Logs matched the worker fingerprint. Group absence, temporary-key absence and three retained Network Watchers were recorded. Raw identifier-bearing state exports are excluded; posted cost and permanent workspace-data purge remain unverified.
 
 ## Lab index
 
@@ -60,5 +62,5 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 | 28 | [Backup with a proven restore](../labs/lab-28-backup-with-a-proven-restore/README.md) | Validated — Azure Backup restore, original file hashes, cleanup and soft-delete retention |
 | 29 | [Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) | Validated — ASR regional test failover, original SHA-256 match, kernel remediation and cleanup |
 | 30 | [Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) | Validated — manual lifecycle, scoped data access, fresh sign-in block and cleanup |
-| 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Planned |
+| 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Validated — reproducible private workload, scoped identity, fault/version recovery, logs and cleanup |
 | 32 | [Independent rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Planned |

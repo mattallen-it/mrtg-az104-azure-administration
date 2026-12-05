@@ -1,0 +1,37 @@
+set -eu
+python3 - <<'PY'
+import hashlib,ipaddress,json,socket,urllib.request,urllib.error
+from pathlib import Path
+state=json.loads(Path('/opt/mrtg/lab31/baseline.json').read_text())
+host=state['storage_host']
+ips=sorted({r[4][0] for r in socket.getaddrinfo(host,443,family=socket.AF_INET)})
+assert ips==['10.31.2.4'],'Endpoint IP differs from reviewed drill target; stop.'
+print('PRIVATE_DNS:',ips)
+opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+url='http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fstorage.azure.com%2F'
+with opener.open(urllib.request.Request(url,headers={'Metadata':'true'}),timeout=15) as response:
+    token=json.load(response)['access_token']
+req=urllib.request.Request('https://'+host+'/'+state['blob_path'],headers={'Authorization':'Bearer '+token,'x-ms-version':'2023-11-03','User-Agent':'MRTG-Lab31-NetworkProbe'})
+try:
+    with opener.open(req,timeout=10) as response:
+        body=response.read()
+        assert response.status==200
+        actual=hashlib.sha256(body).hexdigest()
+        assert actual==state['original_sha256'],'Blob no longer matches the original baseline.'
+        print('BLOB_GET_HTTP:',response.status)
+        print('SHA256:',actual)
+        observed='allowed'
+except urllib.error.HTTPError as error:
+    print('BLOB_GET_HTTP:',error.code)
+    raise SystemExit('Unexpected HTTP response; this is not the intended network timeout.')
+except (urllib.error.URLError,TimeoutError,OSError) as error:
+    reason=getattr(error,'reason',error)
+    if not isinstance(reason,TimeoutError):
+        raise SystemExit('Unexpected transport error: '+type(reason).__name__)
+    print('BLOB_GET_RESULT: NETWORK_TIMEOUT')
+    observed='blocked'
+print('EXPECTED: __EXPECTED__')
+print('OBSERVED:',observed)
+assert observed=='__EXPECTED__','Probe did not match the expected stage.'
+print('PROBE_EXPECTATION=PASS')
+PY

@@ -1,0 +1,11 @@
+Enable succeeded: 
+[stdout]
+PRIVATE_DNS: ['10.31.2.4']
+BLOB_GET_HTTP: 200
+SHA256: ea83a585bb10e049e1ebec86a1cafe7fc4aff26ddf332e5229a5e5daa90b7e4b
+EXPECTED: allowed
+OBSERVED: allowed
+PROBE_EXPECTATION=PASS
+
+[stderr]
+

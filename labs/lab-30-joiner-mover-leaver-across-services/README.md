@@ -8,7 +8,7 @@
 
 **Validated a synthetic employee’s Finance → HR → leaver lifecycle across Microsoft Entra groups, Azure resource permissions and Blob data permissions.** Alex read Finance data while HR listing was denied, then read HR data while Finance listing was denied after a manual group transfer. Offboarding disabled the account, removed its memberships and successfully invoked session revocation; a fresh sign-in failed with error **50057**.
 
-Execution and cleanup ran December 4, 2026, America/Chicago. The lab resource group and department groups were removed; Alex remained in Deleted users. Posted usage, credit application and final cash cost were not captured.
+Execution and cleanup ran December 4, 2026, America/Chicago. The lab resource group and department groups were removed; Alex remained in Deleted users. The December 5 review shows below USD 0.01 posted December usage for the lab group; final billing, credit application and cash spend remain unverified.
 
 ## Business problem
 
@@ -81,11 +81,11 @@ The denied operations were container data-list requests. A separate direct known
 
 The existing administrator, subscription and unrelated resources were retained. Subscription-wide inherited roles were not modified. Budget configuration was not revalidated. No separately purchased user license or trial was introduced.
 
-One small Standard LRS Blob account was deployed; no numeric session estimate or Cost Analysis capture was supplied. Capacity and operations can be metered even for tiny fixtures. Posted usage, credit application, cash spend and final billing remain **unverified**, not assumed zero. See the [cost ledger](../../docs/cost-ledger.md).
+One small Standard LRS Blob account was deployed; no numeric session estimate was supplied. The [December 5 cost review](screenshots/lab30-cost-review-2026-12-05.png) shows December 2026 Actual cost **below USD 0.01**, filtered to rg-mrtg-lab30-jml: Storage below USD 0.01 and Bandwidth USD 0.00; East US and the subscription breakdown also show below USD 0.01. This is a rounded posted snapshot, not an exact zero or final invoice. Credit application, cash spend and final billing remain unverified. Budget: None in this billing view does not establish the absence of a subscription budget. See the [cost ledger](../../docs/cost-ledger.md).
 
 ## Evidence and limits
 
-The [gallery](screenshots/README.md) contains **30 reviewed screenshots**, including two author-redacted replacements. The original exposed Object ID images are excluded. [SHA256SUMS.txt](SHA256SUMS.txt) records the bytes of the prepared images. The original fixture files, credentials, tokens and identity exports are not included; fixture content and sizes are visible in the portal captures. Group creation properties were guided during execution; membership and Azure role assignments have direct readback evidence, but a separate group-type/property capture was not supplied.
+The [gallery](screenshots/README.md) contains **31 reviewed screenshots**, including two author-redacted replacements. The original exposed Object ID images are excluded. [SHA256SUMS.txt](SHA256SUMS.txt) records the bytes of the prepared images. The original fixture files, credentials, tokens and identity exports are not included; fixture content and sizes are visible in the portal captures. Group creation properties were guided during execution; membership and Azure role assignments have direct readback evidence, but a separate group-type/property capture was not supplied.
 
 ![Alex reads the HR proof file after moving departments](screenshots/lab30-mover-hr-read-allowed.png)
 

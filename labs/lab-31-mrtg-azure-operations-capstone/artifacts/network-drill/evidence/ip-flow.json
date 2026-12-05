@@ -1,0 +1,4 @@
+{
+  "Access": "Deny",
+  "Rule": "securityRules/Deny-Lab31-Blob-HTTPS"
+}

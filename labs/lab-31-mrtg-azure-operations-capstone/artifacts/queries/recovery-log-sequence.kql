@@ -1,0 +1,6 @@
+StorageBlobLogs
+| where TimeGenerated > ago(4h)
+| where AccountName startswith "stmrtgl31"
+| where UserAgentHeader contains "MRTG-Lab31-Recovery"
+| project TimeGenerated, OperationName, StatusCode, StatusText, AuthenticationType, HistoricalVersionRequest = Uri contains "versionid="
+| order by TimeGenerated asc

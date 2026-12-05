@@ -202,4 +202,18 @@ Test cleanup succeeded in 1m 11s; the test VM disappeared, replication was remov
 | HR group: Storage Blob Data Reader | hr-data container | HR read allowed after moving Alex to HR |
 | Preparation administrator: Storage Blob Data Contributor | Storage account | Prepared both fixtures; separate from Alex tests |
 
-Opposite-department data listing was denied at both employee stages. Profile Department changed separately from manual group membership. Offboarding removed membership, disabled the account and invoked session revocation; fresh sign-in failed with 50057. Existing-token Blob access was not replayed. The Azure group and lab groups were removed; Alex remained soft-deleted. Shared subscription roles, including an unresolved inherited Unknown Contributor, were not altered. No new user license or premium lifecycle automation was used; posted cost remains unverified.
+Opposite-department data listing was denied at both employee stages. Profile Department changed separately from manual group membership. Offboarding removed membership, disabled the account and invoked session revocation; fresh sign-in failed with 50057. Existing-token Blob access was not replayed. The Azure group and lab groups were removed; Alex remained soft-deleted. Shared subscription roles, including an unresolved inherited Unknown Contributor, were not altered. No new user license or premium lifecycle automation was used. December 5 posted Lab 30 group usage was below USD 0.01; final billing remains unverified.
+
+## Lab 31 — Historical private worker operations capstone
+
+[Lab 31](../labs/lab-31-mrtg-azure-operations-capstone/README.md) deployed an East US Ubuntu B2s_v2 worker from preserved Bicep. Worker 10.31.1.4 had no public IP; Blob DNS resolved to endpoint 10.31.2.4 through the linked private zone. Storage public networking, Shared Key and anonymous access were disabled. A Standard NAT gateway/public IP supplied explicit outbound connectivity for management-agent operations; no inbound application endpoint was deployed.
+
+| Boundary | Control and observed result |
+|---|---|
+| Worker to operations data | System-assigned identity with container-scoped Blob Data Contributor; write 201 and read 200 |
+| Worker to restricted container | No Blob data grant; OAuth list returned 403 AuthorizationPermissionMismatch |
+| Network admission | Scoped priority-200 outbound NSG deny caused timeout; IP flow named rule; removal restored read/hash |
+| Data protection | Original service-side Blob version fetched after controlled overwrite, then uploaded as new current version; original SHA-256 restored |
+| Telemetry | Blob diagnostic categories to Log Analytics; successful/denied OAuth operations and seven-step recovery sequence observed; requester fingerprint matched live VM |
+
+A revision parameter update succeeded incrementally after reviewing provider-default/reference noise; this was not a zero-drift what-if result. The group was deleted and temporary SSH-key absence verified. East US, Central US and West US 2 Network Watchers remain in the shared group. Permanent workspace-data purge and posted cost were not verified. No whole-VM/regional recovery, production egress-hardening or minimum-admin-role claim is made.

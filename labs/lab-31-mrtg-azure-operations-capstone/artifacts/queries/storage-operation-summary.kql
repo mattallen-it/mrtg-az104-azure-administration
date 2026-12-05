@@ -1,0 +1,8 @@
+StorageBlobLogs
+| where TimeGenerated > ago(4h)
+| where AccountName startswith "stmrtgl31"
+| where UserAgentHeader contains "MRTG-Lab31"
+| extend Container = extract(@"/(operations|restricted)(?:/|\?|$)", 1, Uri)
+| extend RequesterFingerprint = substring(hash_sha256(tolower(RequesterObjectId)), 0, 12)
+| summarize Requests=count() by OperationName, StatusCode, StatusText, AuthenticationType, Container, RequesterFingerprint
+| order by Container asc, OperationName asc, StatusCode asc

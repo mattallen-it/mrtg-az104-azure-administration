@@ -1,0 +1,9 @@
+Enable succeeded: 
+[stdout]
+vm-mrtg-lab31-worker
+Blob hostname: stmrtgl31jitt2uviim4sy.blob.core.windows.net
+Resolved IPv4: ['10.31.2.4']
+PRIVATE_DNS_CHECK=PASS
+
+[stderr]
+

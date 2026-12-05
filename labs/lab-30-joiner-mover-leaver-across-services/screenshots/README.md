@@ -1,8 +1,8 @@
 # Lab 30 evidence gallery
 
-**30 published screenshots.**
+**31 published screenshots.**
 
-Execution and cleanup: December 4, 2026, America/Chicago. Two author-redacted replacements mask Alex’s Object ID: the Finance joiner membership and 50057 sign-in log. Their unredacted ZIP originals are excluded. The replacement uploads were encoded as PNG without changing their decoded pixels. All other PNGs retain the supplied archive bytes. No cost capture, original fixture files or identity export was supplied.
+Execution and cleanup: December 4, 2026, America/Chicago. Two author-redacted replacements mask Alex’s Object ID: the Finance joiner membership and 50057 sign-in log. Their unredacted ZIP originals are excluded. The replacement uploads were encoded as PNG without changing their decoded pixels. All other PNGs retain the supplied archive bytes. The separate December 5 cost follow-up shows below USD 0.01 posted usage; it was encoded as PNG without changing decoded pixels. No original fixture files or identity export was supplied.
 
 [Lab results](../README.md) · [Image checksums](../SHA256SUMS.txt)
 
@@ -38,6 +38,7 @@ Execution and cleanup: December 4, 2026, America/Chicago. Two author-redacted re
 | [lab30-storage-created.png](lab30-storage-created.png) | StorageV2 Standard LRS provisioning Succeeded; Hot, anonymous/key access disabled, HTTPS and TLS 1.2, public networking enabled. |
 | [lab30-storage-review-security.png](lab30-storage-review-security.png) | Predeployment security, Microsoft-managed encryption and tags review; no Defender for Storage deployment. |
 | [lab30-storage-review-settings.png](lab30-storage-review-settings.png) | Predeployment Standard LRS, Hot, networking and seven-day soft-delete settings review. |
+| [lab30-cost-review-2026-12-05.png](lab30-cost-review-2026-12-05.png) | December 5 review: December 2026 filtered to the Lab 30 group; Actual and Storage below USD 0.01, Bandwidth USD 0.00; final billing unverified. |
 
 ## Screenshots
 
@@ -220,3 +221,7 @@ Predeployment security, Microsoft-managed encryption and tags review; no Defende
 Predeployment Standard LRS, Hot, networking and seven-day soft-delete settings review.
 
 ![storage review settings](lab30-storage-review-settings.png)
+
+### lab30-cost-review-2026-12-05
+
+![Lab 30 December posted cost below USD 0.01](lab30-cost-review-2026-12-05.png)

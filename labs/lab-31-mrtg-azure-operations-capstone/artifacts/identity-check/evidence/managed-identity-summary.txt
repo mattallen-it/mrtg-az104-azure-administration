@@ -1,0 +1,17 @@
+Enable succeeded: 
+[stdout]
+Private endpoint IPv4: 10.31.2.4
+Managed identity token acquired; token value is not logged.
+Operations fixture already exists; no overwrite performed.
+Operations fixture READ: HTTP 200
+Original SHA256: ea83a585bb10e049e1ebec86a1cafe7fc4aff26ddf332e5229a5e5daa90b7e4b
+Original version: 2026-12-05T18:26:17.3733815Z
+Fixture contents:
+MRTG Lab 31 protected operations record
+Revision: original
+Synthetic data only.
+Restricted container LIST: HTTP 403, AuthorizationPermissionMismatch
+MANAGED_IDENTITY_CHECK=PASS
+
+[stderr]
+

@@ -1,0 +1,15 @@
+Name                                                         Type                                                   Location
+-----------------------------------------------------------  -----------------------------------------------------  ----------
+law-mrtg-lab31                                               Microsoft.OperationalInsights/workspaces               eastus
+nsg-mrtg-lab31-worker                                        Microsoft.Network/networkSecurityGroups                eastus
+stmrtgl31jitt2uviim4sy                                       Microsoft.Storage/storageAccounts                      eastus
+pip-mrtg-lab31-egress                                        Microsoft.Network/publicIPAddresses                    eastus
+privatelink.blob.core.windows.net                            Microsoft.Network/privateDnsZones                      global
+nat-mrtg-lab31                                               Microsoft.Network/natGateways                          eastus
+vnet-mrtg-lab31                                              Microsoft.Network/virtualNetworks                      eastus
+nic-mrtg-lab31-worker                                        Microsoft.Network/networkInterfaces                    eastus
+vm-mrtg-lab31-worker                                         Microsoft.Compute/virtualMachines                      eastus
+disk-mrtg-lab31-worker-os                                    Microsoft.Compute/disks                                eastus
+pe-mrtg-lab31-blob                                           Microsoft.Network/privateEndpoints                     eastus
+privatelink.blob.core.windows.net/link-lab31-worker          Microsoft.Network/privateDnsZones/virtualNetworkLinks  global
+pe-mrtg-lab31-blob.nic.6ef3b89f-570a-4284-ae5c-0fe736875b2a  Microsoft.Network/networkInterfaces                    eastus

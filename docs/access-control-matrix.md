@@ -234,3 +234,16 @@ The [Lab 21](../labs/lab-21-availability-and-scale/README.md) group was absent i
 | Deleted lab identity | Alex retained in Deleted users | Active identity removed; permanent deletion not verified |
 
 Each department’s Storage Blob Data Reader assignment was at its own container scope, while ordinary Reader was at account scope. No direct employee role assignment or account-wide department Blob data role was introduced. The visible inherited Unknown Contributor was not identified or removed; no complete subscription authorization audit is claimed. [Lab 30 results](../labs/lab-30-joiner-mover-leaver-across-services/README.md). No SAS, Shared Key, anonymous data access, premium workflow or Conditional Access policy was used for these tests.
+
+## Lab 31 — Private network path plus scoped workload identity
+
+| Actor / surface | Permission or control | Observed boundary / limit |
+|---|---|---|
+| Existing administrator | Existing Azure deployment/RBAC/Run Command access | Created resources and invoked guest-root scripts; minimum administrator privilege not tested |
+| Worker managed identity | Storage Blob Data Contributor on operations only | Create/read and version-based restore succeeded without keys/SAS; write access intentional |
+| Same worker to restricted | No scoped Blob data grant | ListBlobs returned OAuth 403 AuthorizationPermissionMismatch |
+| Worker outbound Blob connection | Temporary exact source/destination /32 NSG deny, TCP 443 | Timeout with private DNS intact; IP flow identified rule; removing it restored GET/hash |
+| Storage endpoint | Public networking/key/anonymous access disabled; HTTPS/TLS 1.2 | Successful worker requests used private DNS endpoint; independent authenticated public-client denial was not exercised |
+| Storage logs | RequesterObjectId hashed to 12-character fingerprint | ed3e955b14b8 matched the live VM principal fingerprint; raw Object ID excluded |
+
+[Lab 31 results](../labs/lab-31-mrtg-azure-operations-capstone/README.md). The source role, scoped access tests and logged attribution support the tested boundary; they do not establish protection from a compromised root worker, full effective-permission audit, premium identity governance or compliance. Active lab group/key cleanup was verified; directory-side identity deletion and permanent telemetry purge were not independently audited.
