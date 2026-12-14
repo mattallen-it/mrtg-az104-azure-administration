@@ -1,8 +1,8 @@
 # Lab 31 evidence gallery
 
-**26 published screenshots.**
+**27 published screenshots.**
 
-Execution and cleanup: December 5, 2026, America/Chicago. Twenty-four PNGs retain their supplied screenshots-ZIP bytes. Two earlier supplied what-if PNGs are included as numbered continuation captures. The nested raw execution ZIP is excluded because raw what-if and NSG-state exports contain identifiers; reviewed source and selected nonsecret records are published separately. No Lab 31 cost capture or exported KQL result rows was supplied. Query screenshots show UTC timestamps.
+Execution and cleanup: December 5, 2026, America/Chicago. Twenty-four PNGs retain their supplied screenshots-ZIP bytes. Two earlier supplied what-if PNGs are included as numbered continuation captures. The nested raw execution ZIP is excluded because raw what-if and NSG-state exports contain identifiers; reviewed source and selected nonsecret records are published separately. A December 13 cost follow-up shows USD 0.18 posted December usage for the lab group; it is not a final invoice. The cost image is a PNG encoding of the supplied WebP with identical decoded pixels. No exported KQL result rows were supplied. Query screenshots show UTC timestamps.
 
 [Lab results](../README.md) · [Reviewed artifacts](../artifacts/README.md) · [Checksums](../SHA256SUMS.txt)
 
@@ -13,6 +13,7 @@ Execution and cleanup: December 5, 2026, America/Chicago. Twenty-four PNGs retai
 | [lab31-bicep-what-if.png](lab31-bicep-what-if.png) | Checksums/providers passed; Ubuntu image pinned; validation/what-if succeeded with 17 Create entries. Preview did not deploy resources. |
 | [lab31-blob-version-recovery.png](lab31-blob-version-recovery.png) | Controlled overwrite changed SHA-256; old service version fetched after damage and uploaded as current; restored hash matches and DATA_VERSION_RECOVERY=PASS. |
 | [lab31-cleanup-group-absent.png](lab31-cleanup-group-absent.png) | Group deletion completed; az group exists returned false. |
+| [lab31-cost-review-2026-12-13.png](lab31-cost-review-2026-12-13.png) | December 13 review of December 2026 filtered to the lab group: Actual USD 0.18; NAT Gateway 0.08, VMs 0.07, Virtual Network 0.03, Storage and Azure DNS each below 0.01. Final invoice/credits/cash unverified; billing scope masked. |
 | [lab31-eastus-b2sv2-sku-check.png](lab31-eastus-b2sv2-sku-check.png) | Subscription Enabled; Standard_B2s_v2 restrictions empty. This does not guarantee runtime capacity. |
 | [lab31-eastus-bsv2-quota.png](lab31-eastus-bsv2-quota.png) | East US Bsv2 vCPU usage 0 of limit 4 before deployment. |
 | [lab31-eastus-regional-quota.png](lab31-eastus-regional-quota.png) | East US total regional vCPU usage 0 of limit 14 before deployment. |

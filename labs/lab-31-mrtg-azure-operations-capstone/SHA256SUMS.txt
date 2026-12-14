@@ -58,3 +58,4 @@ d984fcab7189b5300ec2389726a1c539eb90b04c0d9b10fe4afd6f0cdb9bddda  screenshots/la
 826e1f3bc66bdb7da6ceae0b7218e14604f378b4ec24ac3258ee6beed85884b3  screenshots/lab31-temporary-keys-removed.png
 0ddecd232876a5bd130c2b81c7d89ad1bee0d42eb85453c6d20588244b9227f3  screenshots/lab31-what-if-summary-parser-error.png
 37c6c3c1cef4541ded6da5c68443734e462affb343c0486199bf6d45b602585f  screenshots/lab31-worker-identity-fingerprint.png
+76ad0f82f49e83ba2ce3fc1f6598d98a264580964f1dc5e3bd8a8d996c16ff86  screenshots/lab31-cost-review-2026-12-13.png

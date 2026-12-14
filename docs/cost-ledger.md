@@ -55,3 +55,5 @@ Series cash ceiling: $100. Record verified credits separately. A $10 monthly bud
 
 Cost reporting can lag. Check retained disks, IPs, plans, endpoints, logs, snapshots, and backup data as applicable.
 
+
+| 2026-12-13 (Lab 31 cost follow-up, America/Chicago) | 31 | Historical execution estimate not recorded; no new deployment | December 2026 filtered to rg-mrtg-lab31-capstone: Actual USD 0.18; NAT Gateway USD 0.08, Virtual Machines USD 0.07, Virtual Network USD 0.03, Storage below USD 0.01 and Azure DNS below USD 0.01. Rounded posted snapshot, not a final invoice or an additional amount to add to earlier snapshots | Unverified; not assumed | Not invoiced/verified | Not finalized | Prior cleanup retained; no new inventory or budget audit | [December 13 capture](../labs/lab-31-mrtg-azure-operations-capstone/screenshots/lab31-cost-review-2026-12-13.png); group-filter coverage only. Budget None in the selected billing view does not establish absence of a subscription budget |

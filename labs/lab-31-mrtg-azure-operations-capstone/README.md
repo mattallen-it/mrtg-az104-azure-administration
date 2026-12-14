@@ -8,7 +8,7 @@
 
 **Deployed a private Azure document-processing worker from Bicep, verified managed-identity permissions, recovered from a controlled NSG fault and restored a damaged Blob from its original service-side version.** The restored SHA-256 matched the baseline. Storage logs linked successful operations and restricted-container denials to the worker’s identity fingerprint.
 
-Execution and cleanup ran December 5, 2026, America/Chicago. A reviewed parameter change was deployed incrementally and access retested without overwriting the proof. The lab group returned exists=false and temporary SSH-key absence was confirmed. Shared Network Watchers remain. Posted cost and permanent Log Analytics data purge were not verified.
+Execution and cleanup ran December 5, 2026, America/Chicago. A reviewed parameter change was deployed incrementally and access retested without overwriting the proof. The lab group returned exists=false and temporary SSH-key absence was confirmed. Shared Network Watchers remain. The December 13 cost review showed USD 0.18 in posted December usage; final billing and permanent Log Analytics data purge remain unverified.
 
 ## Business problem
 
@@ -95,11 +95,11 @@ Before cleanup, an ARM resource list captured the worker/disk/NIC, storage, NAT/
 
 East US, Central US and West US 2 Network Watchers remained in NetworkWatcherRG and were left unchanged. The task-specific private/public SSH-key paths were removed; absence tests printed LAB31_TEMP_KEYS_REMOVED. Original local parameter files were not exported or claimed deleted. Shared subscription roles/budget and unrelated resources were not revalidated.
 
-Paid components included VM runtime and OS disk, NAT gateway/public IP, Blob private endpoint, storage/versions/operations and possible Log Analytics ingestion. The configured ingestion cap was not a guaranteed spending limit. No numeric session estimate or Lab 31 Cost Analysis capture was supplied. Posted usage, credits, cash spend and final billing remain **unverified**, not assumed zero. See the [cost ledger](../../docs/cost-ledger.md).
+Paid components included VM runtime and OS disk, NAT gateway/public IP, Blob private endpoint, storage/versions/operations and possible Log Analytics ingestion. The configured ingestion cap was not a guaranteed spending limit. No numeric session estimate was recorded. The [December 13 Cost Analysis capture](screenshots/lab31-cost-review-2026-12-13.png) filters December 2026 to rg-mrtg-lab31-capstone and shows **USD 0.18 posted usage**: NAT Gateway USD 0.08, Virtual Machines USD 0.07, Virtual Network USD 0.03, Storage below USD 0.01 and Azure DNS below USD 0.01. Displayed service amounts are rounded. This dated snapshot is not a final invoice; credit application, cash spend, final billing and charges outside the group filter remain unverified. Budget None in this billing view does not establish that the subscription has no budget. See the [cost ledger](../../docs/cost-ledger.md).
 
 ## Evidence and limits
 
-The [gallery](screenshots/README.md) contains **26 reviewed screenshots**: 24 from the supplied screenshots ZIP plus two earlier what-if continuation captures. [Reviewed artifacts](artifacts/README.md) preserve 13 executed-package source files and 15 selected execution records unchanged, with reconstructed hash-verified fixtures, reproduced KQL queries and a derived what-if report clearly labeled. [SHA256SUMS.txt](SHA256SUMS.txt) covers the published image/artifact bytes. Raw identifier-bearing state JSON and the raw execution ZIP are excluded; no private key, token value or original local parameter file is published. Query results are captured in images; original exported result rows were not supplied.
+The [gallery](screenshots/README.md) contains **27 reviewed screenshots**: 24 from the supplied screenshots ZIP, two earlier what-if continuation captures and the December 13 cost review. [Reviewed artifacts](artifacts/README.md) preserve 13 executed-package source files and 15 selected execution records unchanged, with reconstructed hash-verified fixtures, reproduced KQL queries and a derived what-if report clearly labeled. [SHA256SUMS.txt](SHA256SUMS.txt) covers the published image/artifact bytes. Raw identifier-bearing state JSON and the raw execution ZIP are excluded; no private key, token value or original local parameter file is published. Query results are captured in images; original exported result rows were not supplied.
 
 ![Scoped network fault, diagnosis and recovery](screenshots/lab31-network-fault-and-recovery.png)
 

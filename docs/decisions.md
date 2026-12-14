@@ -176,3 +176,5 @@ Lab 30 cost follow-up — December 5: retain the original execution-day uncertai
 | Delete disposable group and temporary key files | Group/key absence confirmed; three shared Network Watchers retained; final cost/purge unverified |
 
 [Lab 31 results](../labs/lab-31-mrtg-azure-operations-capstone/README.md). No premium identity license/trial, production application endpoint, formal RTO/RPO objective or regulatory compliance claim was introduced.
+
+Lab 31 cost follow-up — December 13: retain the execution-day cost uncertainty as history and add the group-filtered December snapshot of USD 0.18 posted usage. NAT Gateway USD 0.08, VMs USD 0.07 and Virtual Network USD 0.03 are the displayed main contributors; Storage and Azure DNS are each below USD 0.01. Rounded service values, this scope and a dated snapshot do not establish the final invoice, credit application or cash spend. [Cost capture](../labs/lab-31-mrtg-azure-operations-capstone/screenshots/lab31-cost-review-2026-12-13.png).
