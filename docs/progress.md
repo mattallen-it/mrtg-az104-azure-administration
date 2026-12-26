@@ -1,6 +1,6 @@
 # Lab Portfolio
 
-**31/32 labs validated (Labs 01–31).** Lab 32 remains planned. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
+**32/32 labs validated (Labs 01–32).** Lab 32 validates its executed guided-rebuild scope; it does not establish independent exam readiness. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
 
 [Lab 21 — Availability and scale](../labs/lab-21-availability-and-scale/README.md) verifies initial placement across two zones, web-service failure/recovery, automatic application bootstrap on scale-out, and manual plus CPU-driven autoscale **2 → 3 → 2**. Final HTTP samples passed through both remaining backends. The gallery publishes **34 screenshots**, including author-redacted cleanup, cost and NSG captures.
 
@@ -27,6 +27,8 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 [Lab 30 — Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) publishes 31 reviewed screenshots, including two author-redacted replacements and the December 5 cost review. Alex’s Finance read / HR list denial changed to HR read / Finance list denial after manual membership changes. Account disablement, zero memberships, successful session-revocation request and fresh sign-in failure 50057 were observed. The lab resource group and department groups were removed; Alex remains in Deleted users. Existing-token invalidation was not verified. December 5 posted December usage was below USD 0.01 for the lab group; final billing and cash spend remain unverified.
 
 [Lab 31 — MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) publishes 27 reviewed screenshots, including the December 13 cost review, and a curated artifact set. Bicep baseline/revision deployments, private DNS, worker OAuth operations/restricted-list denial, named NSG timeout/recovery and version-based Blob restoration with original SHA-256 were observed. Logs matched the worker fingerprint. Group absence, temporary-key absence and three retained Network Watchers were recorded. Raw identifier-bearing state exports are excluded. December 13 posted December usage was USD 0.18 for the lab group; final billing, cash spend and permanent workspace-data purge remain unverified.
+
+[Lab 32 — Guided workload rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) publishes 30 reviewed screenshots; seven original execution records and their archive/manifest were verified privately. Private DNS/TLS, read-only operations access, write/restricted-list denial and 200 to 403 to 200 authorization recovery were observed. An early post-removal read remained allowed; exact revocation latency/cache cause is not established. Group absence at 22:44:42Z and operator-confirmed downloaded-key deletion complete the cleanup record. Handover answers were clarified with guidance; posted cost is unverified.
 
 ## Lab index
 
@@ -63,4 +65,4 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 | 29 | [Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) | Validated — ASR regional test failover, original SHA-256 match, kernel remediation and cleanup |
 | 30 | [Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) | Validated — manual lifecycle, scoped data access, fresh sign-in block and cleanup |
 | 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Validated — reproducible private workload, scoped identity, fault/version recovery, logs and cleanup |
-| 32 | [Independent rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Planned |
+| 32 | [Guided workload rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Validated — guided private rebuild, read-only boundary, delayed revocation observation, authorization recovery, handover and cleanup |

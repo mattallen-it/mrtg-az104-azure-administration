@@ -247,3 +247,15 @@ Each department’s Storage Blob Data Reader assignment was at its own container
 | Storage logs | RequesterObjectId hashed to 12-character fingerprint | ed3e955b14b8 matched the live VM principal fingerprint; raw Object ID excluded |
 
 [Lab 31 results](../labs/lab-31-mrtg-azure-operations-capstone/README.md). The source role, scoped access tests and logged attribution support the tested boundary; they do not establish protection from a compromised root worker, full effective-permission audit, premium identity governance or compliance. Active lab group/key cleanup was verified; directory-side identity deletion and permanent telemetry purge were not independently audited.
+
+## Lab 32 — Scoped private-reader boundary
+
+| Principal/phase | Role and scope | Observed behavior | Limit |
+|---|---|---|---|
+| Worker SystemAssigned identity, setup | Storage Blob Data Contributor on operations only | Synthetic PUT 201 and GET 200/content match | Same identity performed setup and steady-state work; no isolated uploader principal |
+| Worker, baseline/recovery | Storage Blob Data Reader on operations only; Contributor removed | Original GET 200; new operations PUT and restricted list both 403 AuthorizationPermissionMismatch | Specific tested operations, not exhaustive effective-access proof |
+| Worker, Reader removed | Reader count zero in management query | Early GET 200 at 21:51:59Z; later GET 403 at 22:30:38Z with private DNS unchanged | Not immediate token invalidation; exact deletion-event time and cache cause unproven |
+| Worker, Reader restored | Reader on operations only | GET/content recovered at 22:33:05Z; write/restricted listing still denied | No broader data role was restored |
+| Existing administrator | Cloud Shell management and elevated VM Run Command | Created containers/roles and ran VM probes | Least-privilege administrator isolation was not tested |
+
+[Lab results](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Storage keys/anonymous/public networking stayed disabled. The group was deleted; downloaded private-key deletion was operator-confirmed. No raw principal IDs or bearer-token values are published.

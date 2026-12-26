@@ -1,6 +1,6 @@
 # MRTG architecture
 
-**Status: Labs 01–29 validated. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
+**Status: Labs 01–32 validated for their documented executed scopes. Disposable Azure workload groups were removed after testing. Lab 16 additionally demonstrated local AD DS Kerberos authentication and department file access over a P2S VPN/file private endpoint; no Entra identity synchronization or production hybrid DNS is claimed.**
 
 The initial Lab 01 baseline used the existing Entra directory and active `MRTG-AZ104-Lab-Subscription` with Owner access. A $10 monthly budget was configured. The temporary tagged resource group was deleted; no paid workload was deployed. Later workload deployments and cleanup are recorded below. This is historical evidence, not a live inventory check. See [Lab 01](../labs/lab-01-subscription-inventory-and-cost-baseline/README.md).
 
@@ -217,3 +217,11 @@ Opposite-department data listing was denied at both employee stages. Profile Dep
 | Telemetry | Blob diagnostic categories to Log Analytics; successful/denied OAuth operations and seven-step recovery sequence observed; requester fingerprint matched live VM |
 
 A revision parameter update succeeded incrementally after reviewing provider-default/reference noise; this was not a zero-drift what-if result. The group was deleted and temporary SSH-key absence verified. East US, Central US and West US 2 Network Watchers remain in the shared group. Permanent workspace-data purge remains unverified. The December 13 group-filtered cost review shows USD 0.18 posted December usage; final billing and cash spend remain unverified. No whole-VM/regional recovery, production egress-hardening or minimum-admin-role claim is made.
+
+## Lab 32 — Guided private-reader rebuild and authorization recovery
+
+[Lab 32](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) rebuilt a disposable East US Ubuntu B2s_v2 reader with guidance. The worker at 10.32.1.4 had no public IP. A worker-subnet NSG denied inbound traffic; Standard NAT/public IP provided explicit outbound connectivity. Storage was Standard LRS Hot with public networking, Shared Key and anonymous access disabled. The Blob endpoint at 10.32.2.4 and linked private DNS zone supported a runtime certificate-validated TLS 1.3 check.
+
+The worker's system-assigned identity temporarily wrote its setup document under operations-scoped Data Contributor, then ran under operations-scoped Data Reader. Operations GET/content succeeded; a new write and restricted list returned 403. Removing Reader initially left a successful read, then a later request returned AuthorizationPermissionMismatch with private DNS unchanged. Restoring Reader recovered GET/content and preserved both negative tests. This is authorization recovery, not data restoration or an exact revocation-latency measurement.
+
+The pre-cleanup inventory recorded 13 ARM entries. Group absence was verified at 2026-12-26T22:44:42Z; local key deletion was operator-confirmed. Shared-resource state, final charges and budget were not freshly audited. No Log Analytics workspace, storage-log diagnostics, alert rule, production endpoint, independently authored IaC rebuild or exam-readiness assessment was validated. See the guided handover summary in the lab results and the [cost ledger](cost-ledger.md).

@@ -178,3 +178,18 @@ Lab 30 cost follow-up — December 5: retain the original execution-day uncertai
 [Lab 31 results](../labs/lab-31-mrtg-azure-operations-capstone/README.md). No premium identity license/trial, production application endpoint, formal RTO/RPO objective or regulatory compliance claim was introduced.
 
 Lab 31 cost follow-up — December 13: retain the execution-day cost uncertainty as history and add the group-filtered December snapshot of USD 0.18 posted usage. NAT Gateway USD 0.08, VMs USD 0.07 and Virtual Network USD 0.03 are the displayed main contributors; Storage and Azure DNS are each below USD 0.01. Rounded service values, this scope and a dated snapshot do not establish the final invoice, credit application or cash spend. [Cost capture](../labs/lab-31-mrtg-azure-operations-capstone/screenshots/lab31-cost-review-2026-12-13.png).
+
+## Lab 32 — Validate the guided scope and access behavior
+
+| Decision | Reason | Evidence/limit |
+|---|---|---|
+| Describe the actual guided rebuild | Portal settings, commands and troubleshooting were supplied step by step | Replaces planned independent scope; no blind assessment/exam-readiness claim |
+| Use private Blob networking and scoped Reader | Workload only reads operations documents | DNS/TLS passed; read 200 with write/restricted-list 403 |
+| Make bootstrap write permission temporary | Seed synthetic data without reopening public/key access | Worker itself briefly held operations Contributor; removed before Reader baseline |
+| Retain early successful post-removal read | A role-list change alone does not prove immediate data denial | Later 403 observed; exact latency and cache mechanism not established |
+| Restore only Reader and retest negatives | Recovery must preserve the intended access boundary | Read/content recovered and write/restricted list stayed denied |
+| Treat the endpoint review as a review | Supplied filename said created but showed Review + create | Rename image; Approved remains operator-reported, with deployed DNS/runtime evidence separately captured |
+| Verify the supplied seven-record archive privately | Check final state/cleanup provenance without expanding publication scope | ZIP/manifest verified; only reviewed screenshots are published as evidence |
+| Separate estimates and posted cost | Monthly VM/disk estimate excludes other lab meters | USD 0.0832/hour compute displayed; no attributable Cost Analysis capture yet |
+
+[Lab 32](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Group absence is evidenced; private-key deletion is operator-confirmed, not a secure-erasure test. No premium user license or trial was introduced.
