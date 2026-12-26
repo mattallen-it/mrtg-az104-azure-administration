@@ -1,0 +1,15 @@
+Name                                                            Type                                                   Location
+--------------------------------------------------------------  -----------------------------------------------------  ----------
+vnet-mrtg-lab32                                                 Microsoft.Network/virtualNetworks                      eastus
+nsg-mrtg-lab32-worker                                           Microsoft.Network/networkSecurityGroups                eastus
+stmrtgl32handover01                                             Microsoft.Storage/storageAccounts                      eastus
+pe-mrtg-lab32-blob                                              Microsoft.Network/privateEndpoints                     eastus
+pe-mrtg-lab32-blob-nic                                          Microsoft.Network/networkInterfaces                    eastus
+privatelink.blob.core.windows.net                               Microsoft.Network/privateDnsZones                      global
+privatelink.blob.core.windows.net/v46lf77cocq7s                 Microsoft.Network/privateDnsZones/virtualNetworkLinks  global
+pip-mrtg-lab32-egress                                           Microsoft.Network/publicIPAddresses                    eastus
+nat-mrtg-lab32                                                  Microsoft.Network/natGateways                          eastus
+lab32-worker-admin                                              Microsoft.Compute/sshPublicKeys                        eastus
+vm-mrtg-lab32-worker936                                         Microsoft.Network/networkInterfaces                    eastus
+vm-mrtg-lab32-worker                                            Microsoft.Compute/virtualMachines                      eastus
+vm-mrtg-lab32-worker_OsDisk_1_7002a07343ed428487b6badc09dd3eed  Microsoft.Compute/disks                                eastus

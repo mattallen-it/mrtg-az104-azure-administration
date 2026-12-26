@@ -2,7 +2,7 @@
 
 **30 published screenshots.**
 
-[Lab results](../README.md) · [Checksums](../SHA256SUMS.txt)
+[Lab results](../README.md) · [Operations handover](../OPERATIONS-HANDOVER.md) · [Reviewed records](../artifacts/README.md) · [Checksums](../SHA256SUMS.txt)
 
 Setup ran December 25–26, 2026, America/Chicago; workload tests and cleanup ran December 26. Runtime output timestamps are UTC. All 30 PNGs preserve the supplied screenshot ZIP bytes; only the misleading private-endpoint review filename was corrected. The final VM review uses the supplied email-redacted replacement. No raw subscription/principal IDs or private-key contents are included. The private-endpoint Approved state and local key deletion were operator-reported, not separately screenshot-verified.
 

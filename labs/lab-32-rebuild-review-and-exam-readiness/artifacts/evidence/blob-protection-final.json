@@ -1,0 +1,13 @@
+{
+  "BlobSoftDelete": {
+    "allowPermanentDelete": false,
+    "days": 7,
+    "enabled": true
+  },
+  "ContainerSoftDelete": {
+    "allowPermanentDelete": null,
+    "days": 7,
+    "enabled": true
+  },
+  "Versioning": null
+}

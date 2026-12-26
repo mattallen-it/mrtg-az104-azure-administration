@@ -189,7 +189,7 @@ Lab 31 cost follow-up — December 13: retain the execution-day cost uncertainty
 | Retain early successful post-removal read | A role-list change alone does not prove immediate data denial | Later 403 observed; exact latency and cache mechanism not established |
 | Restore only Reader and retest negatives | Recovery must preserve the intended access boundary | Read/content recovered and write/restricted list stayed denied |
 | Treat the endpoint review as a review | Supplied filename said created but showed Review + create | Rename image; Approved remains operator-reported, with deployed DNS/runtime evidence separately captured |
-| Verify the supplied seven-record archive privately | Check final state/cleanup provenance without expanding publication scope | ZIP/manifest verified; only reviewed screenshots are published as evidence |
+| Publish the reviewed handover and seven original execution records | Preserve the guided operating summary and inspectable final-state/cleanup provenance after explicit approval | Original ZIP/manifest and records verified; no reconstructed source template or private credentials published |
 | Separate estimates and posted cost | Monthly VM/disk estimate excludes other lab meters | USD 0.0832/hour compute displayed; no attributable Cost Analysis capture yet |
 
 [Lab 32](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Group absence is evidenced; private-key deletion is operator-confirmed, not a secure-erasure test. No premium user license or trial was introduced.

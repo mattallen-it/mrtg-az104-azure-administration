@@ -1,0 +1,8 @@
+{
+  "Anonymous": false,
+  "HTTPS": true,
+  "Name": "stmrtgl32handover01",
+  "PublicNetwork": "Disabled",
+  "SharedKey": false,
+  "TLS": "TLS1_2"
+}

@@ -1,0 +1,15 @@
+{
+  "Identity": "SystemAssigned",
+  "Image": {
+    "exactVersion": "22.04.202612220",
+    "offer": "ubuntu-22_04-lts",
+    "publisher": "canonical",
+    "sku": "server",
+    "version": "latest"
+  },
+  "Name": "vm-mrtg-lab32-worker",
+  "PrivateIP": "10.32.1.4",
+  "PublicIP": "",
+  "Size": "Standard_B2s_v2",
+  "State": "VM running"
+}

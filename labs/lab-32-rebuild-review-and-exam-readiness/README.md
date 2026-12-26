@@ -57,7 +57,7 @@ The worker's final task is read-only. Its own identity temporarily wrote the set
 | Deployed subnet/NSG/NAT configuration | Expected /24s, worker NSG association and NAT on worker only | [Subnets](screenshots/lab32-vnet-subnets.png), [NSG](screenshots/lab32-worker-nsg-subnet.png), [NAT](screenshots/lab32-nat-subnet.png) |
 | VM private address/identity | Running, 10.32.1.4, public IP empty, SystemAssigned | [Final configuration](screenshots/lab32-final-configuration.png) |
 | Private DNS and TLS | At 21:34:14Z, DNS/remote IP 10.32.2.4, TLSv1.3, both checks PASS | [Connectivity](screenshots/lab32-private-storage-connectivity.png) |
-| Storage admission readback | PublicNetwork Disabled, SharedKey false, Anonymous false, HTTPS true, TLS1_2 | [Final configuration](screenshots/lab32-final-configuration.png) |
+| Storage admission readback | PublicNetwork Disabled, SharedKey false, Anonymous false, HTTPS true, TLS1_2 | [Final configuration](screenshots/lab32-final-configuration.png), [security record](artifacts/evidence/storage-security-final.json) |
 | Setup document | PUT 201, GET 200, content/hash match | [Bootstrap](screenshots/lab32-bootstrap-document.png) |
 | Read-only baseline | At 21:47:44Z, GET 200/content match; operations write and restricted list both 403 AuthorizationPermissionMismatch | [Boundary](screenshots/lab32-read-only-boundary.png) |
 | Role removal management view | Reader count zero after self-contained command; old standalone commands afterward show empty-scope errors | Conversation capture; not a clean end-to-end shell run or exact deletion-event timestamp |
@@ -65,7 +65,7 @@ The worker's final task is read-only. Its own identity temporarily wrote the set
 | Authorization fault | At 22:30:38Z, private DNS unchanged, GET 403 AuthorizationPermissionMismatch | [Fault](screenshots/lab32-authorization-fault.png) |
 | Restored assignment | At 22:31:59Z, Reader on operations only; Contributor absent from returned direct/inherited list | [Restored role](screenshots/lab32-reader-restored-role.png) |
 | Recovery | At 22:33:05Z, GET 200 and original content/hash; operations write and restricted list still 403 | [Recovery](screenshots/lab32-authorization-recovery.png) |
-| Evidence integrity | Supplied ZIP CRC and seven manifest hashes passed; nested ZIP matches updated standalone upload | Supplied final archive checked privately; not included in this publication |
+| Evidence integrity | Supplied ZIP CRC and seven manifest hashes passed; nested ZIP matches updated standalone upload | [Original archive](artifacts/lab32-final-evidence.zip), [original manifest](artifacts/SHA256SUMS.txt) |
 | Cleanup | Group exists=false at 22:44:42Z; local private-key deletion operator-confirmed | [Cleanup](screenshots/lab32-cleanup-group-absent.png) |
 
 Original/read/recovered synthetic document SHA-256:
@@ -88,7 +88,7 @@ The payload was MRTG Lab 32 operations document followed by Synthetic lab data o
 
 ## Cleanup and costs
 
-The pre-cleanup ARM inventory recorded 13 entries: VNet, NSG, storage account, Blob endpoint/NIC, private DNS zone/link, NAT gateway/public IP, SSH public-key resource, worker NIC, VM and managed OS disk. It is not an exhaustive list of child containers, roles or extension state. The operator preserved the seven-record archive and manifest; the uploaded copy was verified privately and is not included in this publication. Group deletion completed; the existence check returned false at 2026-12-26T22:44:42Z, and the archive was refreshed with cleanup records.
+The pre-cleanup ARM inventory recorded 13 entries: VNet, NSG, storage account, Blob endpoint/NIC, private DNS zone/link, NAT gateway/public IP, SSH public-key resource, worker NIC, VM and managed OS disk. It is not an exhaustive list of child containers, roles or extension state. The operator preserved the seven-record archive and manifest; the uploaded copy was verified and is now published unchanged with its extracted records. Group deletion completed; the existence check returned false at 2026-12-26T22:44:42Z, and the archive was refreshed with cleanup records.
 
 The operator confirmed deleting the downloaded lab32-worker-admin private-key file after group cleanup. This is a confirmation, not a captured filesystem absence test or secure-erasure claim. Shared resources outside the group, directory-wide assignments, retained/deleted service data and subscription budgets were not freshly audited; no zero-residual-charge claim is made.
 
@@ -96,10 +96,10 @@ The corrected VM review displayed compute at USD 0.0832/hour and a VM/disk month
 
 ## Evidence and limits
 
-The [gallery](screenshots/README.md) publishes **30 reviewed screenshots**. The supplied final ZIP and its seven original record hashes were verified privately; the ZIP and extracted records are not part of this publication. [SHA256SUMS.txt](SHA256SUMS.txt) covers the 30 published screenshots. The private-endpoint review uses the author's subscription-ID redaction, and the VM review uses the author's email-redacted replacement. No raw subscription/principal IDs, private-key contents or token values are published. The supplied endpoint image named created was renamed review because it precedes creation; Approved is operator-reported.
+The [gallery](screenshots/README.md) publishes **30 reviewed screenshots**. The [reviewed execution records](artifacts/README.md) include the unchanged final ZIP, its seven extracted records and original manifest. All seven hashes passed verification. [SHA256SUMS.txt](SHA256SUMS.txt) covers the 30 published screenshots and all public artifact bytes. The private-endpoint review uses the author's subscription-ID redaction, and the VM review uses the author's email-redacted replacement. No raw subscription/principal IDs, private-key contents or token values are published. The supplied endpoint image named created was renamed review because it precedes creation; Approved is operator-reported.
 
 ![Authorization recovered while the write/restricted boundaries remain denied](screenshots/lab32-authorization-recovery.png)
 
-The handover review is summarized in Work performed; no separate handover file is published. This validates the executed guided scope, not an independently authored IaC rebuild, blind fault investigation, least-privilege administrator separation, storage-log attribution, retention restore, compliance certification or AZ-104 exam readiness. No live Log Analytics/alert validation, production workload or exact propagation-time guarantee is claimed. The separate continuation plan for Labs 33–52 is outside this publication; this completes the original 32-lab portfolio.
+The [operations handover](OPERATIONS-HANDOVER.md) consolidates the guided review, rebuild requirements, diagnostic checks and cleanup responsibilities. This validates the executed guided scope, not an independently authored IaC rebuild, blind fault investigation, least-privilege administrator separation, storage-log attribution, retention restore, compliance certification or AZ-104 exam readiness. No live Log Analytics/alert validation, production workload or exact propagation-time guarantee is claimed. The separate continuation plan for Labs 33–52 is outside this publication; this completes the original 32-lab portfolio.
 
 [Previous lab](../lab-31-mrtg-azure-operations-capstone/README.md) · [All labs](../../docs/progress.md)
