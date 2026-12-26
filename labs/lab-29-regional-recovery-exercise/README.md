@@ -2,7 +2,9 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 28 screenshots · [Checksums](SHA256SUMS.txt).
 
 ## Outcome
 
@@ -96,3 +98,5 @@ Hotfix success was supplied as conversation text, not a screenshot/exported log 
 This was an ASR **test failover**, not an actual outage, production cutover, committed failover, reprotection or failback. One static synthetic file was checked; transactional application recovery, multi-VM dependencies and changing-data loss were not tested. No recovery objectives were formally declared before the run; no objective-attainment claim is made. Reported RPO snapshots and retention configuration are separate from measured job duration. No production-readiness or regulatory-compliance claim is made.
 
 References: [Microsoft kernel-module installation](https://github.com/Azure/Azure-SiteRecovery/blob/main/MobilityAgent/KernelModuleDownloadLinks.md) · [A2A kernel-module manifest](https://github.com/Azure/Azure-SiteRecovery/blob/main/MobilityAgent/AzureToAzure/SupportedKernels/9.68.7991.1/UBUNTU-22.04-64_supported_kernels.txt).
+
+[← Lab 28](../lab-28-backup-with-a-proven-restore/README.md) · [All labs](../../docs/progress.md) · [Lab 30 →](../lab-30-joiner-mover-leaver-across-services/README.md)

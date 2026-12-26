@@ -1,12 +1,12 @@
 # Lab 08 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**13 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**13 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab08-final-cost-review.png](lab08-final-cost-review.png) | final cost review |
 | [lab08-operations-subnet-configuration.png](lab08-operations-subnet-configuration.png) | operations subnet configuration |
@@ -24,7 +24,11 @@
 
 ## Capture notes
 
-### Evidence
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+
+### Capture notes
+
+#### Evidence
 
 All 13 screenshots are preserved with consistent filenames. Configuration and review screens establish intended settings; deployment and resource screens establish the deployed state.
 

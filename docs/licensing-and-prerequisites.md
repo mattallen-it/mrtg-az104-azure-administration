@@ -10,8 +10,8 @@ Entra Free is already part of the Azure environment. Azure subscription charges,
 
 | Lab | Scope | Entra Premium dependency / other prerequisites |
 |---|---|---|
-| 01 | [Subscription Inventory and Cost Baseline](../labs/lab-01-subscription-inventory-and-cost-baseline/README.md) | Subscription, budget, tags; no premium identity feature. |
-| 02 | [Resource Organization and Management Hierarchy](../labs/lab-02-resource-organization-and-management-hierarchy/README.md) | Resource groups, tags, management hierarchy. |
+| 01 | [Subscription inventory and cost baseline](../labs/lab-01-subscription-inventory-and-cost-baseline/README.md) | Subscription, budget, tags; no premium identity feature. |
+| 02 | [Resource organization and management hierarchy](../labs/lab-02-resource-organization-and-management-hierarchy/README.md) | Resource groups, tags, management hierarchy. |
 | 03 | [Employee and contractor lifecycle](../labs/lab-03-employee-and-contractor-lifecycle/README.md) | Manual lifecycle and assigned security groups; no Lifecycle Workflows. |
 | 04 | [Scoped administration](../labs/lab-04-scoped-administration/README.md) | Ordinary Azure RBAC; no PIM. |
 | 05 | [Guardrails with policy and locks](../labs/lab-05-guardrails-with-policy-and-locks/README.md) | Azure Policy and locks. |
@@ -41,7 +41,7 @@ Entra Free is already part of the Azure environment. Azure subscription charges,
 | 29 | [Regional recovery exercise](../labs/lab-29-regional-recovery-exercise/README.md) | Tabletop design has no premium identity dependency; live recovery incurs replication/recovery resource costs. |
 | 30 | [Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) | Completed with manually managed department groups, ordinary Azure RBAC and container-scoped Blob data roles. No new paid user license/trial, Lifecycle Workflows, PIM or dynamic user groups. Standard LRS storage usage is separately metered; posted cost unverified. |
 | 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Completed with ordinary Azure RBAC, system-assigned managed identity and Ubuntu 22.04; no new paid user license/trial or premium identity feature. VM/disk, NAT/public IP, private endpoint, Storage and Log Analytics are separately metered; posted cost unverified. |
-| 32 | [Independent Rebuild and Operations Handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Same component dependencies as the rebuilt workload; no blanket all-products license. |
+| 32 | [Guided workload rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Executed guided private VM/Blob rebuild with Entra Free and a system-assigned identity; no premium user-license purchase or trial. VM/disk, NAT, private endpoint/DNS and storage remain metered. |
 
 The classification is an engineering inference from the published scope and the official feature prerequisites below. Planned scopes are brief; deployment design, region availability, quotas, roles, software terms and current prices must be checked before execution.
 

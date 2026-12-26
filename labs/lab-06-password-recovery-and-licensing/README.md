@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 12 screenshots.
 
 ## Outcome
 
-Completed administrator-assisted password recovery for a synthetic user, reviewed reset-target and password-change audit evidence, and verified active-user cleanup. Forgotten-password SSPR was outside scope.
+**Completed administrator-assisted password recovery for a synthetic user, reviewed reset-target and password-change audit evidence, and verified active-user cleanup.** Forgotten-password SSPR was outside scope.
 
 ## Business problem
 

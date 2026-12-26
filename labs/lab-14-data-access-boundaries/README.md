@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 38 screenshots.
 
 ## Outcome
 
-Verified container-scoped blob reads, denied uploads and restricted-container reads, read-only SAS behavior, and old/new account-key rotation results. Cleanup was observed. The SAS denial attribution and final cost total remain limited.
+**Verified container-scoped blob reads, denied uploads and restricted-container reads, read-only SAS behavior, and old/new account-key rotation results.** Cleanup was observed. The SAS denial attribution and final cost total remain limited.
 
 ## Business problem
 

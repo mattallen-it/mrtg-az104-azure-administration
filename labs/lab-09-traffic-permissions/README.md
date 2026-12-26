@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 70 screenshots.
 
 ## Outcome
 
-Tested HTTP reachability through ASG membership removal and restoration: port 8080 succeeded only with the client membership present; port 8081 timed out. Cleanup was verified and USD 0.02 posted usage was reviewed.
+**Tested HTTP reachability through ASG membership removal and restoration: port 8080 succeeded only with the client membership present; port 8081 timed out.** Cleanup was verified and USD 0.02 posted usage was reviewed.
 
 ## Business problem
 

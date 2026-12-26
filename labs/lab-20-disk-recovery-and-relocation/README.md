@@ -2,11 +2,15 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 38 screenshots.
 
 ## Outcome
 
-**Validated November 14, 2026 (America/Chicago):** recovered a deleted file and an overwritten configuration from an incremental managed-disk snapshot. All three synthetic files matched the unchanged original SHA-256 baseline. The restored disk was unmounted, detached, moved to a second resource group, reattached to the same VM and mounted read-only; all three hashes passed again.
+**Recovered a deleted file and an overwritten configuration from an incremental managed-disk snapshot.** All three synthetic files matched the unchanged original SHA-256 baseline. The restored disk was unmounted, detached, moved to a second resource group, reattached to the same VM and mounted read-only; all three hashes passed again.
+
+Execution: November 14, 2026 (America/Chicago).
 
 The reviewed final portal list contained no groups matching `rg-mrtg-lab20` in the selected subscription. Local private-key deletion returned `Test-Path=False`. November 15 posted usage was USD 0.03 for both groups combined; final billed charges remain unverified. Thirty-eight screenshots are published, including the author-supplied redacted VM-review, cleanup-list and cost-review images.
 
@@ -113,4 +117,4 @@ This is combined posted usage for the two selected groups, not separate group to
 - No paid identity license or trial was introduced. SSH used a local account; no managed identity or Entra OS login boundary was tested.
 - Data-disk Delete with VM settings were requested but not independently shown. Cleanup relies on group removal, not that attachment setting. Final billing remains unverified.
 
-[← Lab 19](../lab-19-vm-lifecycle/README.md) · [Lab 21 →](../lab-21-availability-and-scale/README.md)
+[← Lab 19](../lab-19-vm-lifecycle/README.md) · [All labs](../../docs/progress.md) · [Lab 21 →](../lab-21-availability-and-scale/README.md)

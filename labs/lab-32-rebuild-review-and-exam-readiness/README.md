@@ -1,8 +1,10 @@
-# Lab 32 — Guided Workload Rebuild and Operations Handover
+# Lab 32 — Guided workload rebuild and operations handover
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 30 screenshots · [Checksums](SHA256SUMS.txt) · [Execution artifacts](artifacts/README.md) · [Operations handover](OPERATIONS-HANDOVER.md).
 
 ## Outcome
 
@@ -102,4 +104,4 @@ The [gallery](screenshots/README.md) publishes **30 reviewed screenshots**. The 
 
 The [operations handover](OPERATIONS-HANDOVER.md) consolidates the guided review, rebuild requirements, diagnostic checks and cleanup responsibilities. This validates the executed guided scope, not an independently authored IaC rebuild, blind fault investigation, least-privilege administrator separation, storage-log attribution, retention restore, compliance certification or AZ-104 exam readiness. No live Log Analytics/alert validation, production workload or exact propagation-time guarantee is claimed. The separate continuation plan for Labs 33–52 is outside this publication; this completes the original 32-lab portfolio.
 
-[Previous lab](../lab-31-mrtg-azure-operations-capstone/README.md) · [All labs](../../docs/progress.md)
+[← Lab 31](../lab-31-mrtg-azure-operations-capstone/README.md) · [All labs](../../docs/progress.md)

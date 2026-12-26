@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 55 screenshots.
 
 ## Outcome
 
-Verified managed-identity blob reads through service and private endpoints, private DNS, Bastion entry, and external data-access denial. The lab group was removed; the cost review showed USD 1.74 posted usage.
+**Verified managed-identity blob reads through service and private endpoints, private DNS, Bastion entry, and external data-access denial.** The lab group was removed; the cost review showed USD 1.74 posted usage.
 
 ## Business problem
 

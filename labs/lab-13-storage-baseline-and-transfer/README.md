@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 22 screenshots.
 
 ## Outcome
 
-Transferred three synthetic files using Microsoft Entra authentication. A CSV hash mismatch was detected; a fresh download and final three-file SHA-256 comparison matched. Cleanup was verified; final cost remains unverified.
+**Transferred three synthetic files using Microsoft Entra authentication.** A CSV hash mismatch was detected; a fresh download and final three-file SHA-256 comparison matched. Cleanup was verified; final cost remains unverified.
 
 ## Business problem
 

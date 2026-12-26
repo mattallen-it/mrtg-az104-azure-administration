@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 42 screenshots.
 
 ## Outcome
 
-Replicated one synthetic block blob between two disposable storage accounts. Source replication status showed Complete. Independent SHA-256 comparisons confirmed that the initial replica and the fresh download after access restoration matched the original file.
+**Replicated one synthetic block blob between two disposable storage accounts.** Source replication status showed Complete. Independent SHA-256 comparisons confirmed that the initial replica and the fresh download after access restoration matched the original file.
 
 ## Business problem
 

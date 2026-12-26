@@ -1,12 +1,12 @@
 # Lab 13 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**22 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**22 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab13-admin-blob-data-role-review.png](lab13-admin-blob-data-role-review.png) | admin blob data role review |
 | [lab13-cost-review-2026-11-03.png](lab13-cost-review-2026-11-03.png) | cost review 2026 11 03 |
@@ -29,8 +29,13 @@
 | [lab13-transfer-container-created.png](lab13-transfer-container-created.png) | transfer container created |
 | [lab13-transfer-integrity-mismatch.png](lab13-transfer-integrity-mismatch.png) | transfer integrity mismatch |
 | [lab13-transfer-integrity-verified.png](lab13-transfer-integrity-verified.png) | transfer integrity verified |
+| [lab13-cost-review-2026-11-22.png](lab13-cost-review-2026-11-22.png) | November 22 Lab 13 cost review |
 
-## Cost follow-up — November 22, 2026
+## Capture notes
+
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+
+### Cost follow-up — November 22, 2026
 
 November 2026 billing-account view filtered to the lab group(s). Actual headline --; Storage and Bandwidth USD 0.00; Central US and subscription breakdowns USD 0.00. Displayed rounded service costs, not a verified final zero total. Author-redacted billing identity; original amounts, date range and filters retained. Posted/displayed values are not final invoiced or cash costs.
 

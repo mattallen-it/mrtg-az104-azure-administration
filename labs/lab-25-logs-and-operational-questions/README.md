@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 19 screenshots.
 
 ## Outcome
 
-Exported subscription Administrative Activity Logs to Log Analytics and used five KQL queries to investigate a controlled resource-group deletion failure. The saved records show the preceding writes, a failed delete with `ScopeLocked`, attribution through a matching token object fingerprint, and a successful delete after lock removal. Both lab groups and the export setting were removed. Attributable cost remains unconfirmed.
+**Exported subscription Administrative Activity Logs to Log Analytics and used five KQL queries to investigate a controlled resource-group deletion failure.** The saved records show the preceding writes, a failed delete with `ScopeLocked`, attribution through a matching token object fingerprint, and a successful delete after lock removal. Both lab groups and the export setting were removed. Attributable cost remains unconfirmed.
 
 Executed November 21, 2026 America/Chicago; event timestamps below are November 22 UTC. This is a historical disposable deployment.
 
@@ -81,3 +83,7 @@ The [gallery](screenshots/README.md) publishes 19 screenshots. The [evidence dir
 Original bundle SHA-256: `63bb688ec19555ffe20cb3e4d0e6c2bfbd2fcd819de7eff5f2e66a58993759ee`.
 
 Queries use `ago(2h)` and CLI PT2H; rerunning them later does not reproduce this historical window automatically. Results are captured observations, not a current inventory. The configuration export omits the destination ID; the separate screenshot records the destination comparison. The recovery result does not contain a separate lock-removal event. No alert notification, action group, automated response, least-privilege role test, sign-in investigation or production compliance certification is claimed. Alerting belongs to Lab 26.
+
+![Activity Log query shows the controlled deletion failure and recovery](screenshots/lab25-kql-delete-failure-and-recovery.png)
+
+[← Lab 24](../lab-24-controlled-application-release/README.md) · [All labs](../../docs/progress.md) · [Lab 26 →](../lab-26-actionable-alerts/README.md)

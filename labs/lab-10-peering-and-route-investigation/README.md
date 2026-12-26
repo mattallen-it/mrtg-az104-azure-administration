@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 39 screenshots.
 
 ## Outcome
 
-Verified private-IP connectivity across peered VNets, introduced a more specific drop route, and restored connectivity by removing it. Cleanup was verified; the October 18 review showed USD 0.13 posted usage.
+**Verified private-IP connectivity across peered VNets, introduced a more specific drop route, and restored connectivity by removing it.** Cleanup was verified; the October 18 review showed USD 0.13 posted usage.
 
 ## Business problem
 

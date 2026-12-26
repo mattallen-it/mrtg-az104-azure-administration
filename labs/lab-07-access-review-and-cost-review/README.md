@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 19 screenshots.
 
 ## Outcome
 
-Replaced an excessive group Contributor assignment with Reader. The reviewer opened the resource group and received AuthorizationFailed on a tag write. Temporary access, identities and resource group were cleaned up.
+**Replaced an excessive group Contributor assignment with Reader.** The reviewer opened the resource group and received AuthorizationFailed on a tag write. Temporary access, identities and resource group were cleaned up.
 
 ## Business problem
 

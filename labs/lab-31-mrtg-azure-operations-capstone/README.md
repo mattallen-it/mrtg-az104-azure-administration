@@ -2,7 +2,9 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 27 screenshots · [Checksums](SHA256SUMS.txt) · [Execution artifacts](artifacts/README.md).
 
 ## Outcome
 
@@ -107,4 +109,4 @@ This is a private document-processing/recovery workload, not an externally serve
 
 References: [Bicep what-if limits](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if) · [Explicit outbound access](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access) · [Blob private endpoints](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints) · [Blob versioning](https://learn.microsoft.com/en-us/azure/storage/blobs/versioning-enable) · [StorageBlobLogs schema](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/storagebloblogs).
 
-[Previous lab](../lab-30-joiner-mover-leaver-across-services/README.md) · [All labs](../../docs/progress.md) · [Next lab](../lab-32-rebuild-review-and-exam-readiness/README.md)
+[← Lab 30](../lab-30-joiner-mover-leaver-across-services/README.md) · [All labs](../../docs/progress.md) · [Lab 32 →](../lab-32-rebuild-review-and-exam-readiness/README.md)

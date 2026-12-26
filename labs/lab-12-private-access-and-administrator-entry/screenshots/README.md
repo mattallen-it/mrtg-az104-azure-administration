@@ -1,12 +1,12 @@
 # Lab 12 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**55 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**55 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab12-admin-blob-data-role-review.png](lab12-admin-blob-data-role-review.png) | admin blob data role review |
 | [lab12-admin-blob-read-baseline.png](lab12-admin-blob-read-baseline.png) | admin blob read baseline |
@@ -63,3 +63,7 @@
 | [lab12-test-blob-uploaded.png](lab12-test-blob-uploaded.png) | test blob uploaded |
 | [lab12-vnet-deployment-complete.png](lab12-vnet-deployment-complete.png) | vnet deployment complete |
 | [lab12-vnet-review.png](lab12-vnet-review.png) | vnet review |
+
+## Capture notes
+
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.

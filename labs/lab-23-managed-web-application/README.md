@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 16 screenshots · [Source files](source/README.md).
 
 ## Outcome
 
-Deployed a Python 3.12 Flask application to a Linux Free F1 App Service plan in East US 2 after resolving a subscription quota blocker. Verified application and health responses over HTTPS, a runtime setting change without code redeployment, HTTP-to-HTTPS redirection, an IPv4 access denial and recovery. Preserved the original source ZIP with matching hashes and verified resource-group deletion. Execution spanned November 20–21, 2026, local time; attributable cost remains unconfirmed.
+**Deployed a Python 3.12 Flask application to a Linux Free F1 App Service plan in East US 2 after resolving a subscription quota blocker.** Verified application and health responses over HTTPS, a runtime setting change without code redeployment, HTTP-to-HTTPS redirection, an IPv4 access denial and recovery. Preserved the original source ZIP with matching hashes and verified resource-group deletion. Execution spanned November 20–21, 2026, local time; attributable cost remains unconfirmed.
 
 ## Business problem
 
@@ -72,3 +74,7 @@ The November 21 Cost analysis search for rg-mrtg-lab23-web returned **No items f
 The [gallery](screenshots/README.md) contains 16 reviewed screenshots, including author-redacted deployment and billing captures. The support-request notification is withheld because it contains a case number. Intermediate quota views, fulfillment email, stale responses and failed removal are described as troubleshooting history rather than added to this gallery.
 
 The [original source files and ZIP](source/README.md) are preserved byte for byte with checksums. Dependency ranges are not a dependency lockfile, and the archive does not provision infrastructure. `/health` is a static route, not proof of configured App Service Health Check or downstream dependency monitoring. TLS 1.2 is a configuration observation; protocol negotiation below that version was not tested. The network 403 is not an identity-authorization denial. No authentication, managed-identity resource access, private networking, custom domain, deployment slot, scaling, load test or independent infrastructure rebuild was validated.
+
+![Application access returns HTTP 200 after removing the temporary restriction](screenshots/lab23-access-restriction-removed-recovery-200.png)
+
+[← Lab 22](../lab-22-container-delivery/README.md) · [All labs](../../docs/progress.md) · [Lab 24 →](../lab-24-controlled-application-release/README.md)

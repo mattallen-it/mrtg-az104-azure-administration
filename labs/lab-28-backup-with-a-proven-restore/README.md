@@ -2,7 +2,9 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 30 screenshots · [Checksums](SHA256SUMS.txt).
 
 ## Outcome
 
@@ -92,3 +94,7 @@ The November 2026 accumulated-cost view filters both disposable groups. Rounded 
 The [gallery](screenshots/README.md) publishes **30 reviewed screenshots** from the supplied ZIP, covering preflight through restored hashes, cleanup, retained deletion state and the dated cost review. [SHA256SUMS.txt](SHA256SUMS.txt) records the published image bytes. The vault-properties image is the author-supplied redacted replacement. No original script export was supplied.
 
 All business records and the access.csv identity are synthetic. The CSV demonstrates recovered file content, not a real identity or role assignment. Evidence supports recovery of these three files from a filesystem-consistent Azure Backup recovery point. It does not establish full-system recovery, application consistency, cross-region recovery, production backup assurance or regulatory compliance. The restored disks, workload and staging account were temporary and removed; the soft-deleted vault remains a documented retention exception pending scheduled purge.
+
+![All three restored files match their original SHA-256 hashes](screenshots/lab28-restored-files-hash-validation.png)
+
+[← Lab 27](../lab-27-network-incident-response/README.md) · [All labs](../../docs/progress.md) · [Lab 29 →](../lab-29-regional-recovery-exercise/README.md)

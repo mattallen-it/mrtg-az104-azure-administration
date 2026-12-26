@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 13 screenshots.
 
 ## Outcome
 
-Deployed two private subnets, observed portal rejection of an overlapping proposal, and verified that the original ranges remained unchanged. The lab resource group was removed.
+**Deployed two private subnets, observed portal rejection of an overlapping proposal, and verified that the original ranges remained unchanged.** The lab resource group was removed.
 
 ## Business problem
 

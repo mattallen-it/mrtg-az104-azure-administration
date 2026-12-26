@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 16 screenshots · [Source files](source/README.md).
 
 ## Outcome
 
-Validated an App Service release and rollback on November 21, 2026. Production initially served v1.0 and staging v2.0. A swap promoted v2.0; a second swap restored v1.0 without redeploying code. HTTPS application and static health samples returned 200. Slot-specific environment values were verified before deployment and in staging after each swap settled. Original release artifacts match the captured SHA-256 values. The lab group was deleted; November 22 attributable posted usage was USD 0.06; final billing remains unverified.
+**Validated an App Service release and rollback on November 21, 2026.** Production initially served v1.0 and staging v2.0. A swap promoted v2.0; a second swap restored v1.0 without redeploying code. HTTPS application and static health samples returned 200. Slot-specific environment values were verified before deployment and in staging after each swap settled. Original release artifacts match the captured SHA-256 values. The lab group was deleted; November 22 attributable posted usage was USD 0.06; final billing remains unverified.
 
 ## Business problem
 
@@ -74,3 +76,7 @@ The November 21 cost-filter search for rg-mrtg-lab24-release returned **No items
 The [gallery](screenshots/README.md) contains 16 reviewed screenshots, including author-redacted cost evidence. The [release artifacts](source/README.md) preserve original source, deployment ZIPs, manifest and bundle with verified hashes.
 
 Rollback was a deliberate exercise using two healthy releases, not recovery from an induced broken release. Sampled HTTPS 200 responses do not prove uninterrupted availability, zero dropped requests, load capacity or a recovery-time guarantee. The static /health route does not validate dependencies or configured App Service Health Check. There was no database/schema change, automated release pipeline, approval gate, traffic-percentage experiment, authentication, managed identity, private endpoint, access-denial test or independent infrastructure rebuild. Slot-specific environment values are configuration boundaries, not identity-security isolation; both slots shared compute.
+
+![Production returns version 1.0 after rollback; initial staging response has separate verification limits](screenshots/lab24-rollback-production-v1-initial-staging-response.png)
+
+[← Lab 23](../lab-23-managed-web-application/README.md) · [All labs](../../docs/progress.md) · [Lab 25 →](../lab-25-logs-and-operational-questions/README.md)

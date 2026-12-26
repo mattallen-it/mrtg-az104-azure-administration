@@ -28,4 +28,12 @@ Use the shared AZ-104 and Validated badges only after the lab's demonstrated wor
 
 Each gallery must index every image in its folder and state the actual count. Keep specific capture notes when a filename or intermediate setting could be misread. Update the main badge, lab index and progress tracker together when a lab's status changes; the checker compares that badge count with the explicitly listed validated lab numbers. Partial labs remain outside that index and keep their own status. Use [the lab README template](templates/lab-readme.md) for the next completed lab; planned labs must continue to say Planned until execution is evidenced.
 
-The checker also enforces the completed-lab section order, common badges and navigation, complete gallery coverage and counts, and agreement between the validated count and completed index. It flags malformed table rows and skipped heading levels in every explicitly validated lab. Screenshots and Azure behavior still require human review.
+The checker also enforces the completed-lab section order, numbered result/gallery titles, common badges and review navigation, exactly one representative image, previous/next footers, published evidence counts, complete quick-index coverage and agreement between the validated count and completed index. It flags malformed table rows and skipped heading levels in every explicitly validated lab. Screenshots and Azure behavior still require human review.
+
+## Editorial consistency
+
+Start Outcome with one bold sentence describing the demonstrated result. Preserve dates, specific operations, negative tests and important qualifications in the following prose. Use the same eight sections across Labs 01–32; do not replace a failure or an unresolved limitation with generic success wording.
+
+After the navigation, state the actual published screenshot count and link optional checksum, source, artifact and handover files when present. End each results page with adjacent lab numbers and All labs. Each gallery starts with review links, the actual image count and a complete two-column Screenshot index; retain existing provenance and chronological notes under Capture notes.
+
+During a polish-only change, preserve the bytes of screenshots, original scripts/templates, ZIPs and execution records. Keep dated cost snapshots and retained-resource exceptions intact. Do not infer current infrastructure state, permanent purge, immediate token invalidation or exam readiness from historical evidence.

@@ -1,12 +1,12 @@
 # Lab 10 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**39 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**39 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab10-blackhole-route-created.png](lab10-blackhole-route-created.png) | blackhole route created |
 | [lab10-blackhole-route-removed.png](lab10-blackhole-route-removed.png) | blackhole route removed |
@@ -50,26 +50,30 @@
 
 ## Capture notes
 
-### Key evidence
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
 
-### Working baseline
+### Capture notes
+
+#### Key evidence
+
+#### Working baseline
 
 [Operations to Security baseline](lab10-operations-to-security-baseline.png)
 
 [Reverse-direction baseline](lab10-security-to-operations-baseline.png) · [Operations routes](lab10-operations-effective-routes-baseline.png) · [Security routes](lab10-security-effective-routes-baseline.png)
 
-### Controlled failure
+#### Controlled failure
 
 [Active user-defined drop route](lab10-operations-effective-routes-blackhole.png)
 
 [Traffic failure with the drop route](lab10-operations-to-security-route-failure.png)
 
-### Verified recovery
+#### Verified recovery
 
 [Traffic recovered after route removal](lab10-operations-to-security-connectivity-restored.png)
 
 [Restored effective routes](lab10-operations-effective-routes-restored.png)
 
-### Cost review
+#### Cost review
 
 [October 18 posted cost review](lab10-final-cost-review.png)

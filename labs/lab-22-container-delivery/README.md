@@ -2,11 +2,15 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Deployment templates](templates/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 18 screenshots.
 
 ## Outcome
 
-**Validated November 17–19, 2026 (America/Chicago):** delivered Microsoft's sample web image through a Basic Azure Container Registry to Azure Container Instances (ACI) and Azure Container Apps. A user-assigned managed identity had **AcrPull at registry scope**, and the registry admin account was disabled. ACI returned HTTP 200; Container Apps returned HTTPS 200 with matching latest/ready revision names.
+**Delivered Microsoft's sample web image through a Basic Azure Container Registry to Azure Container Instances (ACI) and Azure Container Apps.** A user-assigned managed identity had **AcrPull at registry scope**, and the registry admin account was disabled. ACI returned HTTP 200; Container Apps returned HTTPS 200 with matching latest/ready revision names.
+
+Execution: November 17–19, 2026 (America/Chicago).
 
 A controlled Container Apps ingress change from port **80 to 8081** produced **HTTP 503**. Restoring port **80** returned **HTTP 200**. The lab resource group was subsequently absent (`az group exists` returned `false`). The latest November 20 review showed **USD 0.32** posted usage, up from USD 0.28 on November 19; neither snapshot is a final invoice.
 
@@ -94,4 +98,4 @@ The [gallery](screenshots/README.md) publishes all **16 reviewed screenshots** s
 
 The [two templates and checksum file](templates/README.md) preserve the submitted working artifacts. They are deployment fragments with external prerequisites, not a complete environment rebuild. The screenshot set does not independently archive every setup command, the intermediate logging-validation error or the template hash command; those details come from the reviewed session and uploaded files. The image was imported, not built. No registry push/revocation denial, application authentication, persistent-log query, zone resilience, autoscale execution or production security/performance claim is made.
 
-[Previous lab](../lab-21-availability-and-scale/README.md) · [All labs](../../docs/progress.md) · [Next lab](../lab-23-managed-web-application/README.md)
+[← Lab 21](../lab-21-availability-and-scale/README.md) · [All labs](../../docs/progress.md) · [Lab 23 →](../lab-23-managed-web-application/README.md)

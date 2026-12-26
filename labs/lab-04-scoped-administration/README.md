@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 12 screenshots.
 
 ## Outcome
 
-Tested group-based Reader and Contributor access at Operations resource-group scope. Reader writes and Operator access to Security were denied; an Operator tag update succeeded and was restored. Cleanup was verified in the captured lists.
+**Tested group-based Reader and Contributor access at Operations resource-group scope.** Reader writes and Operator access to Security were denied; an Operator tag update succeeded and was restored. Cleanup was verified in the captured lists.
 
 ## Business problem
 

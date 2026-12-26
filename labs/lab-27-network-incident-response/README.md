@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 21 screenshots · [Checksums](SHA256SUMS.txt).
 
 ## Outcome
 
-Validated a private client-to-application connection, a controlled NSG denial, Network Watcher diagnosis and verified recovery. Client HTTP returned **200 → timeout / 000 → 200**. IP flow verify identified **Deny-Client-HTTP**, then returned Allow after its removal. Connection Monitor showed healthy, failed and recovered states. Cleanup returned resource-group existence=false and zero matching connection monitors.
+**Validated a private client-to-application connection, a controlled NSG denial, Network Watcher diagnosis and verified recovery.** Client HTTP returned **200 → timeout / 000 → 200**. IP flow verify identified **Deny-Client-HTTP**, then returned Allow after its removal. Connection Monitor showed healthy, failed and recovered states. Cleanup returned resource-group existence=false and zero matching connection monitors.
 
 Executed November 25, 2026 America/Chicago; the later CLI timestamps fall on November 26 UTC. Twenty execution screenshots preserve setup, observed tests and cleanup; a twenty-first screenshot records the November 26 cost follow-up. Posted usage for the disposable group was USD 0.69; final total lab cost remains unverified.
 
@@ -91,3 +93,7 @@ No paid Entra or Microsoft 365 user license or trial was introduced. The existin
 The exercise validates one synthetic private TCP/HTTP path with a controlled NSG fault. No DNS fault, route fault, packet capture, KQL investigation, TLS, application authentication, managed identity, least-privilege administrator test or external-source denial was performed. SSH key generation does not establish SSH access. Deployment commands request no inbound SSH rule, but a full effective-rule inventory or external-port scan was not retained. No original ARM/Bicep deployment, endpoint export, raw monitoring records or independent incident timeline export is included. The table above is reconstructed from visible evidence, not a production incident record. No alert notification or automated remediation was tested.
 
 Official references: [Connection Monitor](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-create-using-portal), [IP flow verify](https://learn.microsoft.com/en-us/azure/network-watcher/diagnose-vm-network-traffic-filtering-problem), [Network Watcher agent](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-agent-manage), [Linux Run Command](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/run-command).
+
+![IP flow verification and HTTP 200 confirm network recovery](screenshots/lab27-recovery-ip-flow-and-http200.png)
+
+[← Lab 26](../lab-26-actionable-alerts/README.md) · [All labs](../../docs/progress.md) · [Lab 28 →](../lab-28-backup-with-a-proven-restore/README.md)

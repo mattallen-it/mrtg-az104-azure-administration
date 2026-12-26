@@ -1,12 +1,12 @@
 # Lab 04 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**12 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**12 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab04-groups-cleanup-confirmed.png](lab04-groups-cleanup-confirmed.png) | groups cleanup confirmed |
 | [lab04-operations-role-assignments.png](lab04-operations-role-assignments.png) | operations role assignments |
@@ -20,3 +20,7 @@
 | [lab04-resource-groups-cleanup-confirmed.png](lab04-resource-groups-cleanup-confirmed.png) | resource groups cleanup confirmed |
 | [lab04-resource-groups-created.png](lab04-resource-groups-created.png) | resource groups created |
 | [lab04-users-cleanup-confirmed.png](lab04-users-cleanup-confirmed.png) | users cleanup confirmed |
+
+## Capture notes
+
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.

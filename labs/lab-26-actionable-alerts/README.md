@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 24 screenshots.
 
 ## Outcome
 
-Validated Azure Monitor email delivery for a real failed resource-group deletion, suppression of notifications while a second alert still fired, and restored delivery after suppression was disabled. The three alert instances show suppression states **None → Suppressed → None**. The target stayed protected by a CanNotDelete lock during all three attempts. Final existence checks returned false for both lab groups.
+**Validated Azure Monitor email delivery for a real failed resource-group deletion, suppression of notifications while a second alert still fired, and restored delivery after suppression was disabled.** The three alert instances show suppression states **None → Suppressed → None**. The target stayed protected by a CanNotDelete lock during all three attempts. Final existence checks returned false for both lab groups.
 
 Executed November 22, 2026 America/Chicago. Twenty-four author-redacted screenshots preserve configuration, sample delivery, real events, recovery and cleanup. A later cost review is documented below; the final total remains unverified.
 
@@ -86,3 +88,7 @@ The design used an Activity Log alert and a small number of email notifications,
 No original ARM/Bicep configuration export, alert payload JSON, processing-rule History capture, or machine-readable cost export is included. Suppression applies to notifications; the target failure remained visible. Restoring notification delivery did not resolve the target condition: the lock still blocked deletion until cleanup. Alert acknowledgment, automated remediation, recurrence scheduling, alternate receivers, delivery SLA, least-privilege administration and production compliance were not tested.
 
 Official references: [Action groups](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/action-groups), [Activity Log alerts](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-activity-log), [Alert processing rules](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-processing-rules), [Azure Monitor pricing](https://azure.microsoft.com/en-us/pricing/details/monitor/).
+
+![Notification email received after suppression was disabled](screenshots/lab26-notification-recovery-email-received.png)
+
+[← Lab 25](../lab-25-logs-and-operational-questions/README.md) · [All labs](../../docs/progress.md) · [Lab 27 →](../lab-27-network-incident-response/README.md)

@@ -2,11 +2,15 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 34 screenshots.
 
 ## Outcome
 
-**Validated November 15, 2026 (America/Chicago):** deployed a two-instance Flexible VM Scale Set across Central US zones 1 and 2 behind a public Standard load balancer. Stopping one web service left successful sampled requests through the other backend; restarting it restored both hostnames to traffic. Manual capacity changes and CPU-driven autoscale each completed **2 → 3 → 2**. A scale-out instance bootstrapped its application automatically.
+**Deployed a two-instance Flexible VM Scale Set across Central US zones 1 and 2 behind a public Standard load balancer.** Stopping one web service left successful sampled requests through the other backend; restarting it restored both hostnames to traffic. Manual capacity changes and CPU-driven autoscale each completed **2 → 3 → 2**. A scale-out instance bootstrapped its application automatically.
+
+Execution: November 15, 2026 (America/Chicago).
 
 Final sampled HTTP requests succeeded through both remaining backends. The lab resource group was absent in a reviewed, author-redacted filtered cleanup capture, and the downloaded private-key path returned `False`. A November 16 review showed **USD 0.34** posted usage; final billing remains unverified. This was a web-service fault test, not a simulated availability-zone outage or a production availability guarantee.
 
@@ -103,4 +107,4 @@ The [evidence gallery](screenshots/README.md) contains **34 published screenshot
 
 HTTP checks sampled the lab from the allowed client after each phase. They do not prove production performance, TLS security, uninterrupted existing connections, external-source denial, all failure modes, zone/region disaster recovery or a production SLA. Initial placement across two zones is verified; final post-autoscale zone placement was not separately inspected. The historical public IP is not a current endpoint.
 
-[Previous lab](../lab-20-disk-recovery-and-relocation/README.md) · [All labs](../../docs/progress.md) · [Next lab](../lab-22-container-delivery/README.md)
+[← Lab 20](../lab-20-disk-recovery-and-relocation/README.md) · [All labs](../../docs/progress.md) · [Lab 22 →](../lab-22-container-delivery/README.md)

@@ -1,12 +1,12 @@
 # Lab 07 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**19 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**19 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab07-cost-baseline.png](lab07-cost-baseline.png) | cost baseline |
 | [lab07-excessive-contributor-assignment.png](lab07-excessive-contributor-assignment.png) | excessive contributor assignment |
@@ -30,8 +30,11 @@
 
 ## Capture notes
 
-### Validation evidence
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
 
+### Capture notes
+
+#### Validation evidence
 
 | Evidence | What it proves |
 |---|---|
@@ -55,10 +58,10 @@
 | [Active user cleanup](lab07-review-user-cleanup.png) | Unfiltered active list contains only original administrator. |
 | [Final October cost review](lab07-final-cost-review.png) | Actual cost `--`; no cost reported after cleanup. |
 
-### Least-privilege correction
+#### Least-privilege correction
 
 [Reader replaces Contributor at resource-group scope](lab07-reader-remediation.png)
 
-### Actual denied write
+#### Actual denied write
 
 [Reviewer tag save rejected with AuthorizationFailed](lab07-reviewer-tag-write-denied.png)

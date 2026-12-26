@@ -1,12 +1,12 @@
 # Lab 06 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**12 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**12 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab06-admin-password-reset.png](lab06-admin-password-reset.png) | admin password reset |
 | [lab06-initial-signin-verified.png](lab06-initial-signin-verified.png) | initial signin verified |
@@ -20,3 +20,7 @@
 | [lab06-recovery-user-cleanup.png](lab06-recovery-user-cleanup.png) | recovery user cleanup |
 | [lab06-recovery-user-created.png](lab06-recovery-user-created.png) | recovery user created |
 | [lab06-recovery-user-review.png](lab06-recovery-user-review.png) | recovery user review |
+
+## Capture notes
+
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.

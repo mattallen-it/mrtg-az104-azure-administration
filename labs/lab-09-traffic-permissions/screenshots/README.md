@@ -1,12 +1,12 @@
 # Lab 09 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**70 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**70 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab09-alternative-vm-size-review.png](lab09-alternative-vm-size-review.png) | alternative vm size review |
 | [lab09-app-asg-created.png](lab09-app-asg-created.png) | app asg created |
@@ -81,11 +81,15 @@
 
 ## Capture notes
 
-### Validation evidence
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+
+### Capture notes
+
+#### Validation evidence
 
 Published screenshots were visually reviewed for personal information and credentials. Where necessary, the author's redacted replacements hide subscription IDs and email addresses. Filenames omit duplicate upload suffixes. Setup forms, deployed state, troubleshooting and test results are captioned separately.
 
-### Network foundation
+#### Network foundation
 
 | Screenshot | Evidence and limits |
 |---|---|
@@ -100,7 +104,7 @@ Published screenshots were visually reviewed for personal information and creden
 | [Initial VNet review](lab09-vnet-review.png) | 10.90.0.0/16 and two /24 subnets, both initially private; Bastion, Firewall and DDoS Network Protection disabled |
 | [VNet subnet configuration form](lab09-vnet-subnets-configured.png) | Two /24 subnets within the /16; no NAT gateway selected |
 
-### Traffic rules and ASG membership
+#### Traffic rules and ASG membership
 
 | Screenshot | Evidence and limits |
 |---|---|
@@ -119,7 +123,7 @@ Published screenshots were visually reviewed for personal information and creden
 | [Initial client VM ASG membership](lab09-client-vm-asg-membership.png) | Client NIC vm-mrtg-lab09-client333 and private IP 10.90.10.4 linked to client ASG; subscription ID redacted |
 | [Default NSG inbound rules](lab09-nsg-default-inbound-rules.png) | Initial AllowVnetInBound, AllowAzureLoadBalancerInBound and DenyAllInBound rules before custom rules |
 
-### VM deployment and configuration
+#### VM deployment and configuration
 
 | Screenshot | Evidence and limits |
 |---|---|
@@ -148,7 +152,7 @@ Published screenshots were visually reviewed for personal information and creden
 | [Client B2ts_v2 size selection](lab09-client-vm-b2ts-v2-size-selection.png) | Selected size has two vCPUs and 1 GiB RAM; displayed monthly compute estimate is not actual cost |
 | [Client VM tags](lab09-client-vm-tags.png) | Four lab tag keys selected; full Project value confirmed in final review |
 
-### Quota and deployment troubleshooting
+#### Quota and deployment troubleshooting
 
 | Screenshot | Evidence and limits |
 |---|---|
@@ -166,14 +170,14 @@ Published screenshots were visually reviewed for personal information and creden
 | [Client VM form reset](lab09-client-vm-form-reset.png) | Troubleshooting snapshot: blank VM name, zone 1 and unavailable D2s_v3 selected; settings restored before deployment, reset cause unconfirmed |
 | [Regional vCPU quota baseline](lab09-regional-vcpu-quota-baseline.png) | Total Regional vCPUs in Central US shows usage 0 and limit 10; separate from VM-family quota |
 
-### HTTP validation
+#### HTTP validation
 
 | Screenshot | Evidence and limits |
 |---|---|
 | [App test services ready](lab09-app-test-services-ready.png) | Both listeners active and both local requests return HTTP 200 |
 | [Initial client port tests](lab09-client-to-app-port-tests.png) | HTTP 200 and expected body on port 8080; port 8081 timed out |
 
-### Cleanup and cost review
+#### Cleanup and cost review
 
 | Screenshot | Evidence and limits |
 |---|---|

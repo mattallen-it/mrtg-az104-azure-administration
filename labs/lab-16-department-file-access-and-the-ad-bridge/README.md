@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 73 screenshots.
 
 ## Outcome
 
-Validated departmental Azure Files access using local AD DS identities over a certificate-authenticated point-to-site VPN and a file private endpoint. Finance and HR each read and created a file in their own folder; reading the other department's known file returned Access denied. Both users obtained AES-256 Kerberos service tickets for Azure Files from MRTG-DC02. Azure resources, the temporary client hosts entry, and the storage-account AD computer object were removed afterward.
+**Validated departmental Azure Files access using local AD DS identities over a certificate-authenticated point-to-site VPN and a file private endpoint.** Finance and HR each read and created a file in their own folder; reading the other department's known file returned Access denied. Both users obtained AES-256 Kerberos service tickets for Azure Files from MRTG-DC02. Azure resources, the temporary client hosts entry, and the storage-account AD computer object were removed afterward.
 
 An earlier deployment separately demonstrated deleted-file recovery from an Azure Files share snapshot. Its direct public SMB connection failed, so its recovery evidence and original limitation are retained as the first phase, not presented as successful identity-based access.
 
@@ -112,7 +114,7 @@ Service figures are independently rounded and need not sum exactly to the displa
 
 ![Finance own-folder read and write succeed; HR read denied](screenshots/lab16-finance-access-validation.png)
 
-![HR own-folder read and write succeed; Finance read denied](screenshots/lab16-hr-access-validation.png)
+[HR own-folder read and write succeed; Finance read denied](screenshots/lab16-hr-access-validation.png)
 
 **73 published screenshots:** [complete chronological evidence gallery](screenshots/README.md). The gallery labels the original recovery/connectivity phase separately from the successful rebuild and cleanup. Setup reviews show intended configuration; final readbacks and user operations establish the tested behavior. The submitted endpoint review has the subscription ID removed. No PFX, private key, password, storage key, or VPN XML is published.
 

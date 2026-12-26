@@ -2,11 +2,15 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 52 screenshots.
 
 ## Outcome
 
-**Validated November 14, 2026 (America/Chicago):** deployed an Ubuntu VM, connected through a temporary SSH fallback, attached and persistently mounted a managed data disk, deallocated and resized the VM, and verified unchanged data after returning to the original size. The system-assigned managed identity read its permitted blob with HTTP 200; a write and a read from a different container each returned HTTP 403 with `AuthorizationPermissionMismatch`. A final permitted read returned 200.
+**Deployed an Ubuntu VM, connected through a temporary SSH fallback, attached and persistently mounted a managed data disk, deallocated and resized the VM, and verified unchanged data after returning to the original size.** The system-assigned managed identity read its permitted blob with HTTP 200; a write and a read from a different container each returned HTTP 403 with `AuthorizationPermissionMismatch`. A final permitted read returned 200.
+
+Execution: November 14, 2026 (America/Chicago).
 
 The resource group was deleted and `az group exists` returned `false`. The downloaded private-key path was removed and `Test-Path` returned `False`. **Bastion Developer provisioned successfully but never established a session; its session error remains unresolved.** Validation of the VM lifecycle and storage boundary used the SSH fallback. November 15 posted usage was USD 0.05; final billed charges remain unverified.
 
@@ -118,4 +122,6 @@ The SSH rule image is a pre-save form with the source CIDR omitted. There is no 
 
 The role and REST captures establish the tested container read/write boundary, not all possible storage operations or administrator least privilege. Storage-account setup-role removal was checked by assignment count; enforcement under a fresh administrator token and VM role-revocation behavior were not tested. No production workload, Entra OS login, backup restore, regional recovery, private endpoint or final billing validation is claimed.
 
-[← Lab 18](../lab-18-reproducible-mrtg-deployment/README.md) · [Lab 20 →](../lab-20-disk-recovery-and-relocation/README.md)
+![Managed identity reads the permitted Blob through the SSH fallback](screenshots/lab19-managed-identity-blob-read-allowed.png)
+
+[← Lab 18](../lab-18-reproducible-mrtg-deployment/README.md) · [All labs](../../docs/progress.md) · [Lab 20 →](../lab-20-disk-recovery-and-relocation/README.md)

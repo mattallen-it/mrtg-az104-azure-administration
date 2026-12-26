@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 6 screenshots.
 
 ## Outcome
 
-Established an active subscription with Owner access, saved a USD 10 monthly budget with four alert conditions, and verified creation and removal of an empty tagged resource group. Alert delivery was not tested.
+**Established an active subscription with Owner access, saved a USD 10 monthly budget with four alert conditions, and verified creation and removal of an empty tagged resource group.** Alert delivery was not tested.
 
 ## Business problem
 

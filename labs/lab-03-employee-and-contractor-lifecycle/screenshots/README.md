@@ -1,12 +1,12 @@
 # Lab 03 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**13 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**13 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab03-contractor-access-removed.png](lab03-contractor-access-removed.png) | contractor access removed |
 | [lab03-contractor-deleted.png](lab03-contractor-deleted.png) | contractor deleted |
@@ -21,3 +21,7 @@
 | [lab03-security-groups-created.png](lab03-security-groups-created.png) | security groups created |
 | [lab03-user-cleanup-confirmed.png](lab03-user-cleanup-confirmed.png) | user cleanup confirmed |
 | [lab03-users-created.png](lab03-users-created.png) | users created |
+
+## Capture notes
+
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.

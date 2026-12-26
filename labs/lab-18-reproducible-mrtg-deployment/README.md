@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Deployment files](deployment/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 22 screenshots · [Deployment files](deployment/README.md).
 
 ## Outcome
 
-**Validated:** deployed a parameterized Bicep baseline, inspected and applied a tag change, rejected an invalid NSG priority at provider preflight validation, restored the baseline, then deleted and rebuilt the resource group from unchanged source. The saved deployment outputs matched byte for byte, both source checksums passed, and the final what-if reported **3 no change**. Final deletion was verified with `az group exists` returning `false`.
+**Deployed a parameterized Bicep baseline, inspected and applied a tag change, rejected an invalid NSG priority at provider preflight validation, restored the baseline, then deleted and rebuilt the resource group from unchanged source.** The saved deployment outputs matched byte for byte, both source checksums passed, and the final what-if reported **3 no change**. Final deletion was verified with `az group exists` returning `false`.
 
 Executed November 13, 2026 local time (November 14 UTC). Twenty execution screenshots, one later cost-filter capture and all six submitted deployment artifacts are published. This is infrastructure configuration and rebuild evidence; workload traffic and storage data access were not tested.
 
@@ -92,4 +94,6 @@ The [November 2026 filter search](screenshots/lab18-cost-filter-no-match.png) fo
 - No workload traffic, data-plane authentication, least-privilege deployment role, RBAC denial, permission revocation, partial-deployment recovery or data restore was tested. The priority rejection is a resource-provider validation result, not an authorization denial.
 - Final cleanup is scoped to the named group. No final billing, remaining-credit or whole-subscription inventory claim is made.
 
-[← Lab 17](../lab-17-replication-and-storage-incident-drill/README.md) · [Lab 19 →](../lab-19-vm-lifecycle/README.md)
+![Final what-if reports three unchanged resources after the rebuild](screenshots/lab18-rebuild-what-if-no-change.png)
+
+[← Lab 17](../lab-17-replication-and-storage-incident-drill/README.md) · [All labs](../../docs/progress.md) · [Lab 19 →](../lab-19-vm-lifecycle/README.md)

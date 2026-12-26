@@ -1,12 +1,12 @@
 # Lab 11 — Evidence gallery
 
-[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md)
+[Lab results](../README.md) · [Portfolio](../../../README.md) · [All labs](../../../docs/progress.md) · [Cost ledger](../../../docs/cost-ledger.md)
 
-**65 published screenshots.** Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
+**65 published screenshots.**
 
 ## Screenshot index
 
-| Screenshot | Capture |
+| Screenshot | Observation and scope |
 |---|---|
 | [lab11-backend-failure-application-available.png](lab11-backend-failure-application-available.png) | backend failure application available |
 | [lab11-bsv2-quota-baseline.png](lab11-bsv2-quota-baseline.png) | bsv2 quota baseline |
@@ -76,15 +76,19 @@
 
 ## Capture notes
 
-### Key evidence
+Configuration forms show intended settings at capture time; deployed-state and test captures support the observed results. Scope, cleanup and evidence limits are recorded in the lab README.
 
-### Baseline through the private application name
+### Capture notes
+
+#### Key evidence
+
+#### Baseline through the private application name
 
 [Private DNS resolution and named HTTP access](lab11-private-dns-application-access-verified.png)
 
 [Direct backend tests](lab11-client-to-web-backends-verified.png) · [Frontend IP test](lab11-load-balancer-private-ip-test.png) · [Deployed backend pool](lab11-load-balancer-backend-pool-verified.png)
 
-### Backend failure and recovery
+#### Backend failure and recovery
 
 [Successful requests while web02 nginx was stopped](lab11-backend-failure-application-available.png)
 
@@ -92,16 +96,16 @@
 
 [Stopped service](lab11-web02-service-stopped.png) · [Restored service and local page](lab11-web02-service-restored.png)
 
-### DNS fault isolation and recovery
+#### DNS fault isolation and recovery
 
 [Incorrect DNS mapping fails while the correct frontend IP works](lab11-dns-fault-isolated-from-application.png)
 
 [Named access recovered after restoring the record](lab11-dns-recovery-application-access-verified.png)
 
-### Cleanup
+#### Cleanup
 
 [Lab resource group absent after deletion](lab11-resource-group-cleanup-verified.png)
 
-## Source reconciliation
+### Source reconciliation
 
 The supplied `lab11-load-balancer-health-probe-configuration.png` is byte-identical to `lab11-load-balancer-http-rule-configuration.png`, already published under that name. The gallery retains one copy. Existing sanitized resource-group review and pre-cleanup inventory captures were preserved; the agent-warning image uses the sanitized replacement.

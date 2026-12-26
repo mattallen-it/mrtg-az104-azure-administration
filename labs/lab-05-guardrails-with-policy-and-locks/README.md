@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 7 screenshots.
 
 ## Outcome
 
-Created a Central US resource group, observed an East US rejection identifying the lab policy, and verified that a Delete lock blocked group deletion. The group and policy were removed after testing.
+**Created a Central US resource group, observed an East US rejection identifying the lab policy, and verified that a Delete lock blocked group deletion.** The group and policy were removed after testing.
 
 ## Business problem
 

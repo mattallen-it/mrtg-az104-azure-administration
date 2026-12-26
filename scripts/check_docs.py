@@ -67,12 +67,30 @@ def check_portfolio(root):
         text = path.read_text(encoding='utf-8')
         body = re.sub(r'(?ms)^(`{3,}|~{3,}).*?^\1\s*$', '', text)
         label = path.relative_to(root)
+        if not text.startswith(f'# Lab {number:02} — '):
+            errors.append(f'{label}: missing numbered result title')
+        representative = re.findall(r'!\[[^\]]*\]\((screenshots/[^)]+)\)', body)
+        if len(representative) != 1:
+            errors.append(f'{label}: expected exactly one representative screenshot')
+        footer = []
+        if number > 1:
+            previous_lab = sorted((root / 'labs').glob(f'lab-{number-1:02}-*/README.md'))
+            if len(previous_lab) == 1:
+                footer.append(f'[← Lab {number-1:02}](../{previous_lab[0].parent.name}/README.md)')
+        footer.append('[All labs](../../docs/progress.md)')
+        if number < 32:
+            next_lab = sorted((root / 'labs').glob(f'lab-{number+1:02}-*/README.md'))
+            if len(next_lab) == 1:
+                footer.append(f'[Lab {number+1:02} →](../{next_lab[0].parent.name}/README.md)')
+        if text.rstrip().splitlines()[-1] != ' · '.join(footer):
+            errors.append(f'{label}: inconsistent previous/next navigation')
         if re.findall(r'^## (.+)$', body, re.M) != LAB_SECTIONS:
             errors.append(f'{label}: completed-lab section order differs from template')
         for expected in ['Exam-AZ--104-0078D4', 'Status-Validated-2E7D32',
                          '[Portfolio](../../README.md)',
                          '[All labs](../../docs/progress.md)',
-                         '[Evidence gallery](screenshots/README.md)']:
+                         '[Evidence gallery](screenshots/README.md)',
+                         '[Cost ledger](../../docs/cost-ledger.md)']:
             if expected not in text:
                 errors.append(f'{label}: missing standard badge or navigation: {expected}')
         previous = 0
@@ -103,11 +121,27 @@ def check_portfolio(root):
             errors.append(f'{label}: missing evidence gallery')
             continue
         content = gallery.read_text(encoding='utf-8')
+        if not content.startswith(f'# Lab {number:02} — Evidence gallery\n'):
+            errors.append(f'{gallery.relative_to(root)}: inconsistent gallery title')
+        if f'**Published evidence:** {len(images)} screenshots' not in text:
+            errors.append(f'{label}: published evidence count differs from files')
+        for link in ['[Lab results](../README.md)', '[Portfolio](../../../README.md)',
+                     '[All labs](../../../docs/progress.md)',
+                     '[Cost ledger](../../../docs/cost-ledger.md)']:
+            if link not in content:
+                errors.append(f'{gallery.relative_to(root)}: missing review navigation')
+        if '## Screenshot index\n' not in content:
+            errors.append(f'{gallery.relative_to(root)}: missing screenshot index')
+            index_text = ''
+        else:
+            index_text = content.split('## Screenshot index\n', 1)[1].split('\n## ', 1)[0]
         if f'**{len(images)} published screenshots.**' not in content:
             errors.append(f'{gallery.relative_to(root)}: screenshot count differs from files')
         for name in images:
             if f']({name})' not in content:
                 errors.append(f'{gallery.relative_to(root)}: unindexed image: {name}')
+            if f']({name})' not in index_text:
+                errors.append(f'{gallery.relative_to(root)}: image missing from quick index: {name}')
     main = (root / 'README.md').read_text(encoding='utf-8')
     if f'{completed} of 32 labs validated' not in main:
         errors.append('README.md: completed count is inconsistent')

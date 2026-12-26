@@ -2,11 +2,13 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 29 screenshots.
 
 ## Outcome
 
-Recovered a soft-deleted blob and restored original content after overwrite; both downloaded recoveries matched the original SHA-256. Cleanup and a reported cost below USD 0.01 were reviewed. The lifecycle rule was configured; its tier transition was not observed.
+**Recovered a soft-deleted blob and restored original content after overwrite; both downloaded recoveries matched the original SHA-256.** Cleanup and a reported cost below USD 0.01 were reviewed. The lifecycle rule was configured; its tier transition was not observed.
 
 ## Business problem
 

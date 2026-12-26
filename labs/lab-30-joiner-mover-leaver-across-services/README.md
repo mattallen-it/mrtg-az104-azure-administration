@@ -2,7 +2,9 @@
 
 ![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Validated](https://img.shields.io/badge/Status-Validated-2E7D32)
 
-[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md)
+[Portfolio](../../README.md) · [All labs](../../docs/progress.md) · [Evidence gallery](screenshots/README.md) · [Cost ledger](../../docs/cost-ledger.md)
+
+**Published evidence:** 31 screenshots · [Checksums](SHA256SUMS.txt).
 
 ## Outcome
 
@@ -93,4 +95,4 @@ This demonstrates manual lifecycle administration across Entra groups, Azure man
 
 References: [Blob data-role assignment and portal Reader requirements](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access) · [Error 50057](https://learn.microsoft.com/en-us/troubleshoot/azure/entra/entra-id/app-integration/error-code-aadsts50057-user-account-is-disabled) · [Revoke user access](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access).
 
-[Previous lab](../lab-29-regional-recovery-exercise/README.md) · [All labs](../../docs/progress.md) · [Next lab](../lab-31-mrtg-azure-operations-capstone/README.md)
+[← Lab 29](../lab-29-regional-recovery-exercise/README.md) · [All labs](../../docs/progress.md) · [Lab 31 →](../lab-31-mrtg-azure-operations-capstone/README.md)

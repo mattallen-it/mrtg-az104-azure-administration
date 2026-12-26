@@ -7,11 +7,13 @@ Use this structure when documenting completed work. Replace every placeholder an
 
 [AZ-104 badge] [Validated badge after evidence review]
 
-[Portfolio] · [All labs] · [Evidence gallery]
+[Portfolio] · [All labs] · [Evidence gallery] · [Cost ledger]
+
+**Published evidence:** N screenshots · [Checksums, source files, artifacts or handover when present].
 
 ## Outcome
 
-State the demonstrated result and its most important limitation in two or three sentences.
+Lead with a bold sentence stating the demonstrated result. Follow with the execution date, context and most important limits where relevant. Preserve the distinction between guided and independent work.
 
 ## Business problem
 
@@ -41,7 +43,11 @@ State what was removed, what remained, how cleanup was checked, and the cost rev
 
 Include one representative screenshot and link the complete gallery. State what was not tested.
 
-[Previous lab] · [All labs] · [Next lab]
+[← Lab NN] · [All labs] · [Lab NN →]
 ```
 
-The gallery starts with the actual screenshot count, a table linking every image, and any capture-specific qualifications. Do not add credentials, tokens, private keys, subscription IDs, personal billing details, or unreviewed screenshots.
+Use the same numbered title, badges, review navigation, evidence count and previous/next footer as the existing lab pages. Omit the previous link for Lab 01 and next link for Lab 32. Include exactly one representative image in the results page; other result images can be links to the gallery. Link optional checksums/source/artifact/handover files only when they exist.
+
+Each gallery uses `# Lab NN — Evidence gallery`, links to lab results, portfolio, all labs and the cost ledger, then states `**N published screenshots.**`. A `## Screenshot index` table links every published image with its existing observation and scope. Preserve provenance, chronology, redaction notes, failures and later cost snapshots under `## Capture notes`; use lower-level headings beneath it.
+
+Editing documentation must not change screenshot, original source, archive or execution-record bytes. A dated posted-cost observation is not a final invoice, missing cost is not zero, a configuration review is not runtime proof, and operator confirmation is not an independently captured test. Do not add credentials, tokens, private keys, subscription IDs, personal billing details, or unreviewed screenshots.
