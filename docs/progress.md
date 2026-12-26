@@ -1,6 +1,8 @@
 # Lab Portfolio
 
-**32/32 labs validated (Labs 01–32).** Lab 32 validates its executed guided-rebuild scope; it does not establish independent exam readiness. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
+**32/52 labs validated (Labs 01–32); 20 planned (Labs 33–52).** Lab 32 validates its executed guided-rebuild scope; it does not establish independent exam readiness. Each validated record separates configuration, observed results, troubleshooting, cleanup and evidence limits.
+
+[Continuation roadmap](continuation-roadmap.md) · [Next: Lab 33](../labs/lab-33-why-does-this-identity-have-access/README.md). The continuation task cards are planning records; no new Azure execution or cleanup is claimed.
 
 [Availability and scale](../labs/lab-21-availability-and-scale/README.md) verifies initial placement across two zones, web-service failure/recovery, automatic application bootstrap on scale-out, and manual plus CPU-driven autoscale **2 → 3 → 2**. Final HTTP samples passed through both remaining backends. The gallery publishes **34 screenshots**, including author-redacted cleanup, cost and NSG captures.
 
@@ -66,3 +68,23 @@ The November 16 Lab 21 posted-cost snapshot is **USD 0.34**, not a final invoice
 | 30 | [Joiner, mover, leaver across services](../labs/lab-30-joiner-mover-leaver-across-services/README.md) | Validated — manual lifecycle, scoped data access, fresh sign-in block and cleanup |
 | 31 | [MRTG Azure operations capstone](../labs/lab-31-mrtg-azure-operations-capstone/README.md) | Validated — reproducible private workload, scoped identity, fault/version recovery, logs and cleanup |
 | 32 | [Guided workload rebuild and operations handover](../labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Validated — guided private rebuild, read-only boundary, delayed revocation observation, authorization recovery, handover and cleanup |
+| 33 | [Why does this identity have access?](../labs/lab-33-why-does-this-identity-have-access/README.md) | Planned |
+| 34 | [From policy findings to remediation](../labs/lab-34-from-policy-findings-to-remediation/README.md) | Planned |
+| 35 | [Moves, locks and inherited permissions](../labs/lab-35-moves-locks-and-inherited-permissions/README.md) | Planned |
+| 36 | [Inventory, cost and administration with two shells](../labs/lab-36-inventory-cost-and-administration-with-two-shells/README.md) | Planned |
+| 37 | [Prove a SAS was revoked](../labs/lab-37-prove-a-sas-was-revoked/README.md) | Planned |
+| 38 | [Storage retention and tiering under a time limit](../labs/lab-38-storage-retention-and-tiering-under-a-time-limit/README.md) | Planned |
+| 39 | [Azure Files: find the failed permission gate](../labs/lab-39-azure-files-find-the-failed-permission-gate/README.md) | Planned |
+| 40 | [One storage error, three possible layers](../labs/lab-40-one-storage-error-three-possible-layers/README.md) | Planned |
+| 41 | [Repair configuration drift with Bicep](../labs/lab-41-repair-configuration-drift-with-bicep/README.md) | Planned |
+| 42 | [VM deployment, encryption and boot recovery](../labs/lab-42-vm-deployment-encryption-and-boot-recovery/README.md) | Planned |
+| 43 | [Container identity, revisions and scaling](../labs/lab-43-container-identity-revisions-and-scaling/README.md) | Planned |
+| 44 | [App Service: outbound access and recoverable configuration](../labs/lab-44-app-service-outbound-access-and-recoverable-configuration/README.md) | Planned |
+| 45 | [Effective routes, rules and nontransitive peering](../labs/lab-45-effective-routes-rules-and-nontransitive-peering/README.md) | Planned |
+| 46 | [Healthy probe, broken application](../labs/lab-46-healthy-probe-broken-application/README.md) | Planned |
+| 47 | [DNS records, zone links and delegation](../labs/lab-47-dns-records-zone-links-and-delegation/README.md) | Planned |
+| 48 | [Close the private administrator-entry gap](../labs/lab-48-close-the-private-administrator-entry-gap/README.md) | Planned |
+| 49 | [Collect the guest evidence an activity log cannot show](../labs/lab-49-collect-the-guest-evidence-an-activity-log-cannot-show/README.md) | Planned |
+| 50 | [Choose the right vault and verify the restore](../labs/lab-50-choose-the-right-vault-and-verify-the-restore/README.md) | Planned |
+| 51 | [Independent operations incident exercise](../labs/lab-51-independent-operations-incident-exercise/README.md) | Planned |
+| 52 | [Readiness review and targeted repeat plan](../labs/lab-52-readiness-review-and-targeted-repeat-plan/README.md) | Planned |

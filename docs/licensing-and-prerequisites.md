@@ -2,7 +2,7 @@
 
 ## Decision
 
-**Series baseline: retain Entra Free; do not purchase paid Entra or Microsoft 365 user licenses or activate trials for this series.** Lab 06 validated administrator-assisted password recovery, password-change and sign-in evidence, audit review, and active-user cleanup using this baseline. The original live end-user SSPR exercise requires an eligible license. This is a review of all 32 current README scopes, not a guarantee for implementations that have not yet been designed.
+**Series baseline: retain Entra Free; do not purchase paid Entra or Microsoft 365 user licenses or activate trials for this series.** Lab 06 validated administrator-assisted password recovery, password-change and sign-in evidence, audit review, and active-user cleanup using this baseline. The original live end-user SSPR exercise requires an eligible license. The completed-scope review below covers Labs 01–32. Labs 33–52 have a separate planned prerequisite inventory; neither review guarantees support for an implementation that has not yet been designed and tested.
 
 Entra Free is already part of the Azure environment. Azure subscription charges, Entra user licenses, operating-system/software rights, and service-tier requirements are separate. “No Entra Premium required” does not mean “free lab.”
 
@@ -93,3 +93,30 @@ Keep Entra Free for the current revised series. Design every remaining lab to fi
 - [Azure pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
 
 [Lab portfolio](progress.md)
+
+## Planned continuation prerequisites — Labs 33–52
+
+These requirements come from the saved curriculum. Confirm current service support, quota, permissions and prices before execution. Retain Entra Free; live SSPR/license-assignment tasks stay gated without an eligible license. Azure service tiers and existing AD/software rights are separate prerequisites. No new license purchase or trial is required by this plan.
+
+| Lab | Planned scope | Mode | Prerequisite gate |
+|---|---|---|---|
+| 33 | [Why does this identity have access?](../labs/lab-33-why-does-this-identity-have-access/README.md) | B | One tiny disposable storage account, two containers, two cloud-only non-admin test users, assigned groups; permission to manage test identities and scoped role assignments. |
+| 34 | [From policy findings to remediation](../labs/lab-34-from-policy-findings-to-remediation/README.md) | A/B | Disposable resource group, a low-cost taggable resource, policy assignment permissions, and permission to grant the assignment identity its required narrow role. |
+| 35 | [Moves, locks and inherited permissions](../labs/lab-35-moves-locks-and-inherited-permissions/README.md) | A/B | Two resource groups; a resource type currently supporting a group move; test user, Reader-style scoped assignment and lock permissions. Start with a small storage account if supported. |
+| 36 | [Inventory, cost and administration with two shells](../labs/lab-36-inventory-cost-and-administration-with-two-shells/README.md) | A | Existing personal subscription; Azure CLI and Az PowerShell in a supported local or Cloud Shell environment; inspect any shell storage dependency. |
+| 37 | [Prove a SAS was revoked](../labs/lab-37-prove-a-sas-was-revoked/README.md) | B | Disposable Blob account/container, one synthetic file, ability to create service SAS and stored access policy; keys and SAS remain private. |
+| 38 | [Storage retention and tiering under a time limit](../labs/lab-38-storage-retention-and-tiering-under-a-time-limit/README.md) | B/C | Small synthetic dataset, supported Blob account, versioning/soft-delete permissions and a reviewed retention/tiering cost estimate. |
+| 39 | [Azure Files: find the failed permission gate](../labs/lab-39-azure-files-find-the-failed-permission-gate/README.md) | C | Existing licensed local AD DS/client environment and the documented Lab 16 registration/private access path. No Entra synchronization or new paid user license is assumed. |
+| 40 | [One storage error, three possible layers](../labs/lab-40-one-storage-error-three-possible-layers/README.md) | B | Disposable worker with managed identity, one Blob account/private endpoint and zone, restricted public access; scoped data roles and a positive baseline. |
+| 41 | [Repair configuration drift with Bicep](../labs/lab-41-repair-configuration-drift-with-bicep/README.md) | B | A sanitized copy of the Lab 18/31 Bicep sources, separate disposable group and current Bicep/CLI. Keep the original evidence unchanged. |
+| 42 | [VM deployment, encryption and boot recovery](../labs/lab-42-vm-deployment-encryption-and-boot-recovery/README.md) | B/C | Disposable supported Linux VM/SKU, current host-encryption prerequisites, quotas, boot diagnostics and an independent management path. No new encryption key service is required. |
+| 43 | [Container identity, revisions and scaling](../labs/lab-43-container-identity-revisions-and-scaling/README.md) | B | Disposable ACR and Container App environment; a small known image; managed identity and supported registry permission model. Use the existing non-ABAC AcrPull path unless deliberately redesigning it. |
+| 44 | [App Service: outbound access and recoverable configuration](../labs/lab-44-app-service-outbound-access-and-recoverable-configuration/README.md) | C | Small supported App Service paid tier for selected features, separate integration/private-endpoint subnets if used, storage and managed identity. Price the plan before creating it. |
+| 45 | [Effective routes, rules and nontransitive peering](../labs/lab-45-effective-routes-rules-and-nontransitive-peering/README.md) | B | Three small VNets, two disposable endpoints, explicit address plan and approved management/bootstrap egress. Avoid an NVA, VPN gateway or firewall deployment for this exercise. |
+| 46 | [Healthy probe, broken application](../labs/lab-46-healthy-probe-broken-application/README.md) | B | Small internal Standard Load Balancer, two disposable application backends and a client; enough approved budget for three short-lived endpoints. |
+| 47 | [DNS records, zone links and delegation](../labs/lab-47-dns-records-zone-links-and-delegation/README.md) | B | Disposable private zone/VNet link and test client. Public-zone exercise uses an isolated zone and no real external users; changing registrar delegation requires an existing domain you control. |
+| 48 | [Close the private administrator-entry gap](../labs/lab-48-close-the-private-administrator-entry-gap/README.md) | B/C | Disposable Linux VM, verified credentials, supported region/SKU and Bastion eligibility. Prefer Developer when suitable; inspect a paid tier estimate before choosing it. |
+| 49 | [Collect the guest evidence an activity log cannot show](../labs/lab-49-collect-the-guest-evidence-an-activity-log-cannot-show/README.md) | B | Disposable Linux VM, minimal workspace, Azure Monitor Agent and supported data collection rule/association; approved ingestion and retention settings. |
+| 50 | [Choose the right vault and verify the restore](../labs/lab-50-choose-the-right-vault-and-verify-the-restore/README.md) | C | Reviewed Backup vault/Recovery Services support matrix, a small supported workload, required service identity roles and an acceptable retention/cleanup cost plan. |
+| 51 | [Independent operations incident exercise](../labs/lab-51-independent-operations-incident-exercise/README.md) | B | Sanitized templates, access matrix, documented remaining allowance, synthetic proof data and the preceding lab records. Choose one compute option only. |
+| 52 | [Readiness review and targeted repeat plan](../labs/lab-52-readiness-review-and-targeted-repeat-plan/README.md) | A | Current official study guide, saved lab evidence and Microsoft practice assessment. No additional Azure estate required. |

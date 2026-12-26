@@ -104,4 +104,4 @@ The [gallery](screenshots/README.md) publishes **30 reviewed screenshots**. The 
 
 The [operations handover](OPERATIONS-HANDOVER.md) consolidates the guided review, rebuild requirements, diagnostic checks and cleanup responsibilities. This validates the executed guided scope, not an independently authored IaC rebuild, blind fault investigation, least-privilege administrator separation, storage-log attribution, retention restore, compliance certification or AZ-104 exam readiness. No live Log Analytics/alert validation, production workload or exact propagation-time guarantee is claimed. The separate continuation plan for Labs 33–52 is outside this publication; this completes the original 32-lab portfolio.
 
-[← Lab 31](../lab-31-mrtg-azure-operations-capstone/README.md) · [All labs](../../docs/progress.md)
+[← Lab 31](../lab-31-mrtg-azure-operations-capstone/README.md) · [All labs](../../docs/progress.md) · [Lab 33 →](../lab-33-why-does-this-identity-have-access/README.md)

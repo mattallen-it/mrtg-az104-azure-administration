@@ -56,3 +56,9 @@ Series cash ceiling: $100. Record verified credits separately. A $10 monthly bud
 | 2026-12-25–26 (Lab 32 execution/cleanup, America/Chicago) | 32 | Displayed B2s_v2 compute USD 0.0832/hour; corrected VM/disk monthly estimate USD 63.14, not a full session/lab total. NAT/public IP, Blob private endpoint/DNS, LRS storage/operations and runtime are additional meters; no new premium user license/trial | No Lab 32 Cost Analysis capture supplied; posted usage unverified, not assumed zero | Unverified; not assumed | Not invoiced/verified | Not finalized | No lab group after cleanup check; shared resources, retained service data and budget not freshly audited; local private-key deletion operator-confirmed | Group exists=false at 2026-12-26T22:44:42Z; [cleanup capture](../labs/lab-32-rebuild-review-and-exam-readiness/screenshots/lab32-cleanup-group-absent.png), [original cleanup record](../labs/lab-32-rebuild-review-and-exam-readiness/artifacts/evidence/group-exists-after-cleanup.txt), [Lab 32](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Delayed cost follow-up pending |
 
 Cost reporting can lag. Check retained disks, IPs, plans, endpoints, logs, snapshots, and backup data as applicable.
+
+## Planned continuation — Labs 33–52
+
+The [continuation roadmap](continuation-roadmap.md) carries forward the **same $100 series cash ceiling**, review at $70 cumulative cash and pause on new paid work at $85. It adds no new allowance. Remaining cash allowance, credits and final invoices are unverified until reconciled. Adding task cards is not Azure usage and does not establish zero cost for future work.
+
+Before each paid session, record the actual SKU/region, runtime and estimate, including diagnostics, retained storage, backup and networking. Add dated usage and cleanup records after execution. Do not add later snapshots of the same usage twice. Cost modes A/B/C in the roadmap describe planning effort and gates, not price guarantees.

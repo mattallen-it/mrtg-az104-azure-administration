@@ -193,3 +193,13 @@ Lab 31 cost follow-up — December 13: retain the execution-day cost uncertainty
 | Separate estimates and posted cost | Monthly VM/disk estimate excludes other lab meters | USD 0.0832/hour compute displayed; no attributable Cost Analysis capture yet |
 
 [Lab 32](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Group absence is evidenced; private-key deletion is operator-confirmed, not a secure-erasure test. No premium user license or trial was introduced.
+
+## December 26, 2026 — Extend the planned series to Lab 52
+
+| Decision | Reason | Evidence/limit |
+|---|---|---|
+| Adopt the saved Labs 33–52 curriculum | Continue from demonstrated work toward independent diagnosis and recovery | Twenty task cards are Planned; no new execution results |
+| Keep Labs 01–32 validated for their recorded scope | Preserve reviewed evidence and historical qualifications | Lab 32 remains a guided rebuild and handover |
+| Carry forward the existing cash ceiling and Entra Free baseline | Avoid treating the continuation as a new budget or license purchase | Remaining cash allowance is unknown until reconciled; service prerequisites need session review |
+| Separate planned topology/access from observed records | A published task card is not deployed infrastructure | Update architecture, access and cost records after actual work |
+| Use evidence gaps to choose repeats | Lab count alone does not establish readiness | See the [roadmap](continuation-roadmap.md) and [planning crosswalk](continuation-objective-coverage.csv) |

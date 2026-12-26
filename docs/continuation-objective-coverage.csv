@@ -1,0 +1,26 @@
+Domain,Topic cluster (paraphrased),Original lab references,Continuation lab references,Limits / next proof needed,Evidence status
+Identity/governance,User/group lifecycle and external users,"03, 30",33,Guest testing requires another owned identity; no live claim carried forward.,Review source evidence; new labs Planned
+Identity/governance,License assignment and SSPR,"03, 06","33, 52",Live SSPR and eligible-license assignment remain gated; administrator reset is a different test.,Review source evidence; new labs Planned
+Identity/governance,"Built-in roles, scopes and effective access","04, 14, 30","33, 35",Validate direct/group/inherited paths without broader access as a shortcut.,Review source evidence; new labs Planned
+Identity/governance,"Policy, tags and locks","05, 18","34, 35","Add observed remediation, distinguish management locks from data access.",Review source evidence; new labs Planned
+Identity/governance,"Hierarchy, subscription and cost administration","01, 02, 07","35, 36",Existing subscription retained; management-group/subscription changes may remain design-only.,Review source evidence; new labs Planned
+Storage,"SAS, policies, keys and access paths","12, 14","37, 40",Prove policy-linked service-SAS revocation with an unexpired control.,Review source evidence; new labs Planned
+Storage,"Accounts, redundancy, replication and encryption","13, 17","38, 40",Compare platform encryption configuration; no untested regional failover claim.,Review source evidence; new labs Planned
+Storage,"Transfers, Explorer/AzCopy and containers/shares","13, 16","38, 39",Use prior transfer evidence; revisit whichever transfer tool has not been used.,Review source evidence; new labs Planned
+Storage,"Protection, versions, snapshots, tiers and lifecycle","15, 16","38, 39",Manual tier change does not prove scheduled lifecycle execution.,Review source evidence; new labs Planned
+Storage,File identity and permissions,16,39,Retain AD DS/default-share-permission baseline; cloud group share RBAC is not assumed.,Review source evidence; new labs Planned
+Compute,"ARM/Bicep interpretation, editing, export and deployment","18, 31",41,Inspect generated templates and independently rebuild.,Review source evidence; new labs Planned
+Compute,"VM sizing, disks, host encryption and moves","19, 20",42,Actual prior move was a restored disk group move; VM subscription/region moves stay explicit gaps unless performed.,Review source evidence; new labs Planned
+Compute,Availability and scale sets,21,42,Prior zonal VMSS exists; availability-set deployment needs separate evidence or gap label.,Review source evidence; new labs Planned
+Compute,"ACR, ACI and Container Apps sizing/scaling",22,43,"Fresh pull, revisions and observed scaling differ from cached execution/configuration.",Review source evidence; new labs Planned
+Compute,"App Service plans, scale and releases","23, 24",44,Prior slots do not establish automatic scaling or backup.,Review source evidence; new labs Planned
+Compute,"App Service TLS, DNS, backup and networking","23, 24","44, 47",Custom binding requires owned domain/tier; backup requires a supported selected path.,Review source evidence; new labs Planned
+Networking,"Addressing, peering, public IPs and routes","08, 10","45, 46",Internal load balancing does not establish public frontend deployment.,Review source evidence; new labs Planned
+Networking,NSG/ASG and effective traffic rules,"09, 27","40, 45, 46",Demonstrate the chosen path and separate probes from client flow.,Review source evidence; new labs Planned
+Networking,"Bastion, service/private endpoints","12, 19, 31","40, 48",Lab 19 interactive entry remains historically unresolved until new evidence closes the gap.,Review source evidence; new labs Planned
+Networking,DNS and load-balancer diagnosis,"11, 21","46, 47",Authoritative lookup alone does not prove registrar delegation.,Review source evidence; new labs Planned
+Monitoring,"Metrics, logs, KQL, alerts and processing","25, 26",49,Add guest collection evidence; prior Activity Log is not guest telemetry.,Review source evidence; new labs Planned
+Monitoring,"Insights, Network Watcher and Connection Monitor","26, 27","45, 49","Mark each Insights product collected, inspected or untested separately.",Review source evidence; new labs Planned
+Recovery,"Vault selection, policy and restore",28,50,Recovery Services result does not establish the Backup vault workflow.,Review source evidence; new labs Planned
+Recovery,"ASR configuration, test failover and reporting",29,50,Reuse live prior failover evidence; distinguish job time from application RTO/RPO.,Review source evidence; new labs Planned
+Integrated,Independent rebuild and unfamiliar incidents,"31, 32","51, 52",Lab 32 validates a guided rebuild and handover; independent unfamiliar incident work remains Planned in Labs 51–52.,Review source evidence; new labs Planned

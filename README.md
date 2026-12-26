@@ -1,12 +1,12 @@
 # MRTG Azure Administration
 
-![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Labs validated](https://img.shields.io/badge/Labs_validated-32_of_32-2E7D32)
+![AZ-104](https://img.shields.io/badge/Exam-AZ--104-0078D4) ![Labs validated](https://img.shields.io/badge/Labs_validated-32_of_52-2E7D32)
 
 An Azure administration portfolio for the fictional **Monroe Redstone Technology Group (MRTG)**. The work connects identity and access control, resource governance, networking, storage, troubleshooting, and recovery.
 
-**32 of 32 labs validated: Labs 01–32.** Each record documents its executed scope, observed results, troubleshooting, cleanup and evidence limits. Lab 32 was a guided rebuild and handover review; portfolio completion is not an independent assessment or an exam-readiness score.
+**32 of 52 labs validated: Labs 01–32. Labs 33–52 are Planned.** Each validated record documents its executed scope, observed results, troubleshooting, cleanup and evidence limits. Lab 32 was a guided rebuild and handover review; portfolio completion is not an independent assessment or an exam-readiness score.
 
-Use the lab index below to find a demonstrated task, then review its validation table and representative screenshot. Every lab links to a complete screenshot index, adjacent labs and the shared cost ledger. Original source files, execution artifacts and checksums are linked where available.
+Use the lab index below to find a demonstrated task, then review its validation table and representative screenshot. Every validated lab links to a complete screenshot index, adjacent labs and the shared cost ledger. Original source files, execution artifacts and checksums are linked where available.
 
 [Lab progress](docs/progress.md) · [Architecture](docs/architecture.md) · [Access matrix](docs/access-control-matrix.md) · [Cost ledger](docs/cost-ledger.md)
 
@@ -47,7 +47,36 @@ Use the lab index below to find a demonstrated task, then review its validation 
 | [31 — MRTG Azure operations capstone](labs/lab-31-mrtg-azure-operations-capstone/README.md) | Bicep deployment and reviewed change; private managed-identity data access; NSG timeout/recovery; Blob version restore with matching SHA-256; OAuth logs and cleanup | Validated |
 | [32 — Guided workload rebuild and operations handover](labs/lab-32-rebuild-review-and-exam-readiness/README.md) | Private worker DNS/TLS, operations read 200 with write/restricted-list 403, delayed Reader removal, 403 fault and bounded recovery; handover and cleanup | Validated |
 
-[View all 32 labs and progress](docs/progress.md)
+[View all 52 labs and progress](docs/progress.md)
+
+## Planned continuation — Labs 33–52
+
+Twenty assignments extend the series through independent diagnosis, narrow access corrections, recovery and operational handover. These task cards contain no new implementation results. Start with [Lab 33](labs/lab-33-why-does-this-identity-have-access/README.md) and the [continuation roadmap](docs/continuation-roadmap.md).
+
+| Lab | Planned assignment | Focus | Status |
+|---|---|---|---|
+| 33 | [Why does this identity have access?](labs/lab-33-why-does-this-identity-have-access/README.md) | Identity and governance | Planned |
+| 34 | [From policy findings to remediation](labs/lab-34-from-policy-findings-to-remediation/README.md) | Identity and governance | Planned |
+| 35 | [Moves, locks and inherited permissions](labs/lab-35-moves-locks-and-inherited-permissions/README.md) | Identity and governance | Planned |
+| 36 | [Inventory, cost and administration with two shells](labs/lab-36-inventory-cost-and-administration-with-two-shells/README.md) | Identity and governance | Planned |
+| 37 | [Prove a SAS was revoked](labs/lab-37-prove-a-sas-was-revoked/README.md) | Storage | Planned |
+| 38 | [Storage retention and tiering under a time limit](labs/lab-38-storage-retention-and-tiering-under-a-time-limit/README.md) | Storage | Planned |
+| 39 | [Azure Files: find the failed permission gate](labs/lab-39-azure-files-find-the-failed-permission-gate/README.md) | Storage | Planned |
+| 40 | [One storage error, three possible layers](labs/lab-40-one-storage-error-three-possible-layers/README.md) | Storage and networking | Planned |
+| 41 | [Repair configuration drift with Bicep](labs/lab-41-repair-configuration-drift-with-bicep/README.md) | Compute and deployment | Planned |
+| 42 | [VM deployment, encryption and boot recovery](labs/lab-42-vm-deployment-encryption-and-boot-recovery/README.md) | Compute | Planned |
+| 43 | [Container identity, revisions and scaling](labs/lab-43-container-identity-revisions-and-scaling/README.md) | Compute | Planned |
+| 44 | [App Service: outbound access and recoverable configuration](labs/lab-44-app-service-outbound-access-and-recoverable-configuration/README.md) | Compute | Planned |
+| 45 | [Effective routes, rules and nontransitive peering](labs/lab-45-effective-routes-rules-and-nontransitive-peering/README.md) | Networking | Planned |
+| 46 | [Healthy probe, broken application](labs/lab-46-healthy-probe-broken-application/README.md) | Networking | Planned |
+| 47 | [DNS records, zone links and delegation](labs/lab-47-dns-records-zone-links-and-delegation/README.md) | Networking | Planned |
+| 48 | [Close the private administrator-entry gap](labs/lab-48-close-the-private-administrator-entry-gap/README.md) | Networking | Planned |
+| 49 | [Collect the guest evidence an activity log cannot show](labs/lab-49-collect-the-guest-evidence-an-activity-log-cannot-show/README.md) | Monitoring | Planned |
+| 50 | [Choose the right vault and verify the restore](labs/lab-50-choose-the-right-vault-and-verify-the-restore/README.md) | Monitoring and recovery | Planned |
+| 51 | [Independent operations incident exercise](labs/lab-51-independent-operations-incident-exercise/README.md) | Integrated administration | Planned |
+| 52 | [Readiness review and targeted repeat plan](labs/lab-52-readiness-review-and-targeted-repeat-plan/README.md) | Integrated review | Planned |
+
+The existing series cash ceiling and Entra Free baseline continue; the extension does not reset the budget. [Prerequisites and cost gates](docs/continuation-roadmap.md) must be reviewed before each deployment. Lab count alone does not establish exam readiness.
 
 ## How to review this portfolio
 

@@ -259,3 +259,7 @@ Each department’s Storage Blob Data Reader assignment was at its own container
 | Existing administrator | Cloud Shell management and elevated VM Run Command | Created containers/roles and ran VM probes | Least-privilege administrator isolation was not tested |
 
 [Lab results](../labs/lab-32-rebuild-review-and-exam-readiness/README.md). Storage keys/anonymous/public networking stayed disabled. The group was deleted; downloaded private-key deletion was operator-confirmed. No raw principal IDs or bearer-token values are published.
+
+## Planned continuation — Authorization tests
+
+No new role assignments or effective-access results are claimed by adding the [continuation](continuation-roadmap.md). Lab 33 will compare direct, group and inherited Azure assignments; Lab 37 will isolate service-SAS policy revocation; Lab 39 will distinguish share authorization from folder ACLs; Lab 40 will separate DNS/network faults from data authorization. Record expected and actual allowed/denied operations under the specific tested identity before changing this matrix.

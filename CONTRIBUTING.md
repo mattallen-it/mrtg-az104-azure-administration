@@ -32,8 +32,14 @@ The checker also enforces the completed-lab section order, numbered result/galle
 
 ## Editorial consistency
 
-Start Outcome with one bold sentence describing the demonstrated result. Preserve dates, specific operations, negative tests and important qualifications in the following prose. Use the same eight sections across Labs 01–32; do not replace a failure or an unresolved limitation with generic success wording.
+Start Outcome with one bold sentence describing the demonstrated result. Preserve dates, specific operations, negative tests and important qualifications in the following prose. Use the same eight sections across validated labs in the 01–52 series; do not replace a failure or an unresolved limitation with generic success wording.
 
 After the navigation, state the actual published screenshot count and link optional checksum, source, artifact and handover files when present. End each results page with adjacent lab numbers and All labs. Each gallery starts with review links, the actual image count and a complete two-column Screenshot index; retain existing provenance and chronological notes under Capture notes.
 
 During a polish-only change, preserve the bytes of screenshots, original scripts/templates, ZIPs and execution records. Keep dated cost snapshots and retained-resource exceptions intact. Do not infer current infrastructure state, permanent purge, immediate token invalidation or exam readiness from historical evidence.
+
+## Planned continuation format
+
+Labs 33–52 begin as Planned task cards, with numbered titles, the AZ-104/Planned badges, shared review links, and adjacent-lab navigation. Include the request, prerequisites, tasks, controlled fault, required evidence, knowledge check, cleanup/cost plan and pending execution record. Do not add empty evidence galleries or a Validated badge. Use the [execution worksheet](templates/lab-execution-record.md) when work begins.
+
+Update the main count badge, validated index, continuation table, roadmap and progress statuses together as results change. The checker derives the series length from the badge, checks every numbered folder and compares status membership across the indexes. When moving a Planned lab to Validated, use the completed format and provide actual evidence.
